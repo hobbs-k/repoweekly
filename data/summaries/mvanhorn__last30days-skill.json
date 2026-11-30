@@ -1,0 +1,19 @@
+{
+  "readme_hash": "617895d96413c671157e9f06932ad7f521e2352b",
+  "generated": "2026-11-30T05:11:43.999Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "An AI agent skill that searches Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and other platforms in parallel, then synthesizes a grounded summary scored by real human engagement like upvotes, likes, and prediction-market odds.",
+    "why_trending": "It was featured as GitHub Trending's #1 Repository of the Day and offers a novel 'search people, not editors' approach that bridges walled-garden platforms via a single agent, attracting 4,898 stars in one week.",
+    "who_its_for": "Developers, researchers, salespeople, and anyone who needs current, crowdsourced intelligence on a person, company, or topic from multiple social platforms at once.",
+    "beginner_friendly": false,
+    "difficulty": "easy",
+    "tags": [
+      "ai-agent",
+      "search",
+      "osint",
+      "multi-platform",
+      "cli"
+    ]
+  }
+}

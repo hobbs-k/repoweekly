@@ -1,0 +1,82 @@
+{
+  "week": "2026-W48",
+  "source": "github.com/trending?since=weekly",
+  "fetched": "2026-11-30T05:11:24.430Z",
+  "repos": [
+    {
+      "full_name": "backnotprop/plannotator",
+      "stars_this_week": 1370,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "google-labs-code/stitch-skills",
+      "stars_this_week": 2387,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "GoogleChrome/modern-web-guidance-src",
+      "stars_this_week": 1662,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "n8n-io/nod",
+      "stars_this_week": 2065,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "stars_this_week": 1958,
+      "language": "Go"
+    },
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "stars_this_week": 4898,
+      "language": "Python"
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "stars_this_week": 1061,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "tradermonty/claude-trading-skills",
+      "stars_this_week": 1220,
+      "language": "Python"
+    },
+    {
+      "full_name": "ag-ui-protocol/ag-ui",
+      "stars_this_week": 1035,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "meta/astryx",
+      "stars_this_week": 1803,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "pookjw/HermesEnabler",
+      "stars_this_week": 251,
+      "language": "Objective-C"
+    },
+    {
+      "full_name": "we-promise/sure",
+      "stars_this_week": 1190,
+      "language": "Ruby"
+    },
+    {
+      "full_name": "obsidianmd/obsidian-skills",
+      "stars_this_week": 1465,
+      "language": "Shell"
+    },
+    {
+      "full_name": "dream-num/univer",
+      "stars_this_week": 1068,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "kajisho5/ffmpeg-skill",
+      "stars_this_week": 3016,
+      "language": "Python"
+    }
+  ]
+}

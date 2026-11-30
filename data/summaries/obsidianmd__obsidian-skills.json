@@ -1,0 +1,19 @@
+{
+  "readme_hash": "ba2bde41be3b6ccc39c9ddb469d6657c41d0938e",
+  "generated": "2026-11-30T05:13:18.766Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "A collection of Agent Skills that let AI assistants like Claude, ChatGPT, and Cursor work with Obsidian vaults using Markdown, Bases, JSON Canvas, and other open formats.",
+    "why_trending": "It is an official plugin for many popular AI agents and follows the Agent Skills specification, making it widely compatible as agent-tool integration grows.",
+    "who_its_for": "Developers and power users who want their AI agents to read, write, and manage Obsidian vault content.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "agents",
+      "obsidian",
+      "markdown",
+      "jsoncanvas",
+      "skills"
+    ]
+  }
+}

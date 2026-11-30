@@ -1,0 +1,19 @@
+{
+  "readme_hash": "6085ae29ca25c5a59f5811b3fc88450fde3d0b18",
+  "generated": "2026-11-30T05:13:10.413Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Modern Web Guidance is a set of skills that embed web platform expertise, best practices, and browser compatibility data into coding agents. It provides a CLI tool that returns targeted, expert-curated guidelines to help agents generate modern, production-ready web code instead of legacy patterns.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Developers who use AI coding agents and want them to follow current web platform best practices.",
+    "beginner_friendly": false,
+    "difficulty": "easy",
+    "tags": [
+      "web-development",
+      "ai-coding-assistant",
+      "best-practices",
+      "cli",
+      "modern-web"
+    ]
+  }
+}

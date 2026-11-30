@@ -1,0 +1,462 @@
+{
+  "week": "2026-W48",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "generated": "2026-11-30T05:11:38.130Z",
+  "growth_source": "bootstrap",
+  "license": "Data is free to use. A link back to RepoWeekly is appreciated.",
+  "top": [
+    {
+      "rank": 1,
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "command-line",
+        "data-science",
+        "dsh",
+        "dsh-plugin",
+        "golang",
+        "instagram",
+        "llms",
+        "nlp",
+        "osint",
+        "polymarket",
+        "python3",
+        "reddit",
+        "terminal",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ],
+      "stars_total": 77641,
+      "stars_gained": 4898,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-11-29",
+        "open_issues": 19,
+        "contributors": 198,
+        "good_first_issues": 0,
+        "age_days": 310
+      },
+      "summary": {
+        "what_it_is": "An AI agent skill that searches Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and other platforms in parallel, then synthesizes a grounded summary scored by real human engagement like upvotes, likes, and prediction-market odds.",
+        "why_trending": "It was featured as GitHub Trending's #1 Repository of the Day and offers a novel 'search people, not editors' approach that bridges walled-garden platforms via a single agent, attracting 4,898 stars in one week.",
+        "who_its_for": "Developers, researchers, salespeople, and anyone who needs current, crowdsourced intelligence on a person, company, or topic from multiple social platforms at once.",
+        "beginner_friendly": false,
+        "difficulty": "easy",
+        "tags": [
+          "ai-agent",
+          "search",
+          "osint",
+          "multi-platform",
+          "cli"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "ffmpeg",
+        "gemini-cli-extension",
+        "loudness-normalization",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "subtitles",
+        "transcoding",
+        "video",
+        "video-editing",
+        "whisper"
+      ],
+      "stars_total": 12743,
+      "stars_gained": 3016,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-11-30",
+        "open_issues": 16,
+        "contributors": 22,
+        "good_first_issues": 0,
+        "age_days": 87
+      },
+      "summary": {
+        "what_it_is": "A local video editor for coding agents that provides 42 FFmpeg tools with a machine-readable contract and an MCP server, enabling agents like Claude Code, Cursor, and Codex to cut, caption, reframe, normalize loudness, and export videos for platforms without cloud or API keys.",
+        "why_trending": "Featured as GitHub Trending repository of the day, gaining significant stars in a short period.",
+        "who_its_for": "Developers using coding agents (Claude Code, Cursor, Codex) who want to add local video editing capabilities to their agents.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "ffmpeg",
+          "video-editing",
+          "mcp",
+          "ai-agents",
+          "python"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars_total": 14444,
+      "stars_gained": 2387,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-11-29",
+        "open_issues": 25,
+        "contributors": 26,
+        "good_first_issues": 0,
+        "age_days": 317
+      },
+      "summary": {
+        "what_it_is": "A library of agent skills and plugins for Google Stitch that follow the Agent Skills open standard. It provides design, build, and utility skills compatible with coding agents like Codex, Claude Code, Cursor, and others.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers using Google Stitch with AI coding agents who want to automate design workflows.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "typescript",
+          "agent-skills",
+          "mcp",
+          "google-stitch",
+          "plugins"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n",
+        "openai",
+        "personal-agent",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "telegram-bot",
+        "typescript",
+        "whatsapp-bot"
+      ],
+      "stars_total": 5324,
+      "stars_gained": 2065,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-11-29",
+        "open_issues": 127,
+        "contributors": 53,
+        "good_first_issues": 0,
+        "age_days": 65
+      },
+      "summary": {
+        "what_it_is": "Nod is an open-source personal AI agent that runs locally on your machine with its own browser. It automates tasks like chasing invoices, preparing call briefs, and canceling subscriptions across Gmail, Calendar, Slack, Notion, and the web, and asks for approval before acting.",
+        "why_trending": "It is a new research-preview release from n8n that combines local-first AI with browser automation, a topic attracting attention. The project offers downloadable installers for macOS, Windows, and Linux, and gained over 2,000 stars in a week.",
+        "who_its_for": "Developers and power users who want a private, self-hosted personal assistant that can control a real browser to complete multi-step web tasks.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "ai-agent",
+          "browser-automation",
+          "local-first",
+          "self-hosted",
+          "typescript"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "stars_total": 55440,
+      "stars_gained": 1958,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-11-30",
+        "open_issues": 368,
+        "contributors": 235,
+        "good_first_issues": 5,
+        "age_days": 195
+      },
+      "summary": {
+        "what_it_is": "Open Code Review is an AI-powered code review CLI tool that reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. It can also scan entire files for auditing unfamiliar codebases.",
+        "why_trending": "Recently open-sourced after being battle-tested internally at Alibaba with tens of thousands of developers, and it publishes strong benchmark results showing high precision and low token usage compared to general-purpose agents.",
+        "who_its_for": "Developers and teams who want an AI-powered code review tool that integrates with CI pipelines and supports multiple languages and LLM providers.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "code-review",
+          "ai",
+          "cli",
+          "go",
+          "llm"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "avatar": "https://avatars.githubusercontent.com/u/69631?v=4",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "topics": [],
+      "stars_total": 32270,
+      "stars_gained": 1803,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-11-30",
+        "open_issues": 832,
+        "contributors": 156,
+        "good_first_issues": 1,
+        "age_days": 324
+      },
+      "summary": {
+        "what_it_is": "Astryx is an open source design system from Meta with 150+ accessible React components, theming, dark mode, templates, and a CLI. It works with React 19+ and StyleX, and is built for both human developers and AI assistants.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "React developers and teams who want a customizable design system that works with AI coding assistants.",
+        "beginner_friendly": true,
+        "difficulty": "medium",
+        "tags": [
+          "design-system",
+          "react",
+          "stylex",
+          "typescript",
+          "cli"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "avatar": "https://avatars.githubusercontent.com/u/1778935?v=4",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "topics": [],
+      "stars_total": 11817,
+      "stars_gained": 1662,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-11-29",
+        "open_issues": 405,
+        "contributors": 83,
+        "good_first_issues": 0,
+        "age_days": 306
+      },
+      "summary": {
+        "what_it_is": "Modern Web Guidance is a set of skills that embed web platform expertise, best practices, and browser compatibility data into coding agents. It provides a CLI tool that returns targeted, expert-curated guidelines to help agents generate modern, production-ready web code instead of legacy patterns.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers who use AI coding agents and want them to follow current web platform best practices.",
+        "beginner_friendly": false,
+        "difficulty": "easy",
+        "tags": [
+          "web-development",
+          "ai-coding-assistant",
+          "best-practices",
+          "cli",
+          "modern-web"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "avatar": "https://avatars.githubusercontent.com/u/65011256?v=4",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "topics": [
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
+      ],
+      "stars_total": 53469,
+      "stars_gained": 1465,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-11-26",
+        "open_issues": 8,
+        "contributors": 28,
+        "good_first_issues": 0,
+        "age_days": 331
+      },
+      "summary": {
+        "what_it_is": "A collection of Agent Skills that let AI assistants like Claude, ChatGPT, and Cursor work with Obsidian vaults using Markdown, Bases, JSON Canvas, and other open formats.",
+        "why_trending": "It is an official plugin for many popular AI agents and follows the Agent Skills specification, making it widely compatible as agent-tool integration grows.",
+        "who_its_for": "Developers and power users who want their AI agents to read, write, and manage Obsidian vault content.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "agents",
+          "obsidian",
+          "markdown",
+          "jsoncanvas",
+          "skills"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "claude-code",
+        "code-review",
+        "codex",
+        "obsidian",
+        "opencode",
+        "pi-mono",
+        "plan-mode",
+        "skills"
+      ],
+      "stars_total": 14465,
+      "stars_gained": 1370,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-11-30",
+        "open_issues": 240,
+        "contributors": 231,
+        "good_first_issues": 0,
+        "age_days": 336
+      },
+      "summary": {
+        "what_it_is": "Plannotator is a local, browser-based review surface for AI coding agents. It lets you annotate plans, specs, markdown, HTML, and code diffs, then send feedback directly back to the agent so it can act on your comments.",
+        "why_trending": "The project recently launched Plannotator Inbox, a new feature that aggregates messages, questions, and guided reviews from multiple agents into one window, which likely drove the sharp star increase this week.",
+        "who_its_for": "Developers who use AI coding agents (Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, etc.) and want a unified way to review and steer agent output.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "agents",
+          "code-review",
+          "claude-code",
+          "codex",
+          "opencode"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "avatar": "https://avatars.githubusercontent.com/u/205491838?v=4",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "topics": [],
+      "stars_total": 9110,
+      "stars_gained": 1220,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-11-30",
+        "open_issues": 55,
+        "contributors": 49,
+        "good_first_issues": 0,
+        "age_days": 406
+      },
+      "summary": {
+        "what_it_is": "A Claude Skills-based toolkit that gives individual investors structured workflows for market review, risk management, trade planning, journaling, and process improvement. It focuses on long-term investing with ETFs and dividend stocks, plus disciplined swing trading when conditions allow.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Time-constrained individual investors who want a repeatable decision process for long-term investing and occasional swing trading.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "trading",
+          "ai",
+          "workflow",
+          "investing",
+          "claude-skills"
+        ]
+      }
+    }
+  ],
+  "gems": []
+}

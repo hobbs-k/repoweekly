@@ -1,0 +1,19 @@
+{
+  "readme_hash": "04ac0fd219dc09953c9e91b32843cd915dc86288",
+  "generated": "2026-11-30T05:11:57.402Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "A local video editor for coding agents that provides 42 FFmpeg tools with a machine-readable contract and an MCP server, enabling agents like Claude Code, Cursor, and Codex to cut, caption, reframe, normalize loudness, and export videos for platforms without cloud or API keys.",
+    "why_trending": "Featured as GitHub Trending repository of the day, gaining significant stars in a short period.",
+    "who_its_for": "Developers using coding agents (Claude Code, Cursor, Codex) who want to add local video editing capabilities to their agents.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "ffmpeg",
+      "video-editing",
+      "mcp",
+      "ai-agents",
+      "python"
+    ]
+  }
+}

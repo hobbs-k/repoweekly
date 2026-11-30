@@ -1,0 +1,19 @@
+{
+  "readme_hash": "36f15a54aeebda8d970439ab2a1d4b4d8663d774",
+  "generated": "2026-11-30T05:12:21.158Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Nod is an open-source personal AI agent that runs locally on your machine with its own browser. It automates tasks like chasing invoices, preparing call briefs, and canceling subscriptions across Gmail, Calendar, Slack, Notion, and the web, and asks for approval before acting.",
+    "why_trending": "It is a new research-preview release from n8n that combines local-first AI with browser automation, a topic attracting attention. The project offers downloadable installers for macOS, Windows, and Linux, and gained over 2,000 stars in a week.",
+    "who_its_for": "Developers and power users who want a private, self-hosted personal assistant that can control a real browser to complete multi-step web tasks.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "ai-agent",
+      "browser-automation",
+      "local-first",
+      "self-hosted",
+      "typescript"
+    ]
+  }
+}

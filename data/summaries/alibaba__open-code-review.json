@@ -1,0 +1,19 @@
+{
+  "readme_hash": "9420ace18fe6a0f0388759846ce66d1afccfb719",
+  "generated": "2026-11-30T05:12:47.931Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Open Code Review is an AI-powered code review CLI tool that reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. It can also scan entire files for auditing unfamiliar codebases.",
+    "why_trending": "Recently open-sourced after being battle-tested internally at Alibaba with tens of thousands of developers, and it publishes strong benchmark results showing high precision and low token usage compared to general-purpose agents.",
+    "who_its_for": "Developers and teams who want an AI-powered code review tool that integrates with CI pipelines and supports multiple languages and LLM providers.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "code-review",
+      "ai",
+      "cli",
+      "go",
+      "llm"
+    ]
+  }
+}

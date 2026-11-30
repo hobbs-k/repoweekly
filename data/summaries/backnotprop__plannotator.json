@@ -1,0 +1,19 @@
+{
+  "readme_hash": "1b9982954d7cc1206dc68c269cdf8be8ef14a2bc",
+  "generated": "2026-11-30T05:13:29.985Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Plannotator is a local, browser-based review surface for AI coding agents. It lets you annotate plans, specs, markdown, HTML, and code diffs, then send feedback directly back to the agent so it can act on your comments.",
+    "why_trending": "The project recently launched Plannotator Inbox, a new feature that aggregates messages, questions, and guided reviews from multiple agents into one window, which likely drove the sharp star increase this week.",
+    "who_its_for": "Developers who use AI coding agents (Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, etc.) and want a unified way to review and steer agent output.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "agents",
+      "code-review",
+      "claude-code",
+      "codex",
+      "opencode"
+    ]
+  }
+}

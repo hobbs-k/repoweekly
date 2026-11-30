@@ -1,0 +1,19 @@
+{
+  "readme_hash": "89b1545a7001f1bbf15db57af3353c8c00538b03",
+  "generated": "2026-11-30T05:12:08.536Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "A library of agent skills and plugins for Google Stitch that follow the Agent Skills open standard. It provides design, build, and utility skills compatible with coding agents like Codex, Claude Code, Cursor, and others.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Developers using Google Stitch with AI coding agents who want to automate design workflows.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "typescript",
+      "agent-skills",
+      "mcp",
+      "google-stitch",
+      "plugins"
+    ]
+  }
+}

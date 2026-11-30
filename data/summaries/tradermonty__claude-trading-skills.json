@@ -1,0 +1,19 @@
+{
+  "readme_hash": "a97ee279dd991fa76f9fa9f17b41f63689df517e",
+  "generated": "2026-11-30T05:13:38.235Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "A Claude Skills-based toolkit that gives individual investors structured workflows for market review, risk management, trade planning, journaling, and process improvement. It focuses on long-term investing with ETFs and dividend stocks, plus disciplined swing trading when conditions allow.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Time-constrained individual investors who want a repeatable decision process for long-term investing and occasional swing trading.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "trading",
+      "ai",
+      "workflow",
+      "investing",
+      "claude-skills"
+    ]
+  }
+}
