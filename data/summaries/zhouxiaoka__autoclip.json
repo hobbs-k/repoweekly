@@ -1,0 +1,19 @@
+{
+  "readme_hash": "071a0bd4cd4904ee1027cf823bf3072bc328ad5d",
+  "generated": "2026-12-07T05:16:37.441Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "AutoClip is a local-first desktop application that automatically turns long videos, podcasts, interviews, and live streams into short clips ready for TikTok, YouTube Shorts, Reels, and other platforms. It handles speaker tracking, caption generation, cover creation, and title writing entirely on your machine without subscriptions.",
+    "why_trending": "The project recently released v1.6 with major new features including an AI Style Cloner that extracts visual styles from reference clips, a 36-template studio with GSAP motion effects, and live stream replay support for Twitch and other platforms.",
+    "who_its_for": "Content creators, podcasters, and streamers who want to repurpose long-form video into short-form clips without paying for cloud services.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "ai-video-editor",
+      "desktop-app",
+      "local-first",
+      "video-clipping",
+      "content-repurposing"
+    ]
+  }
+}

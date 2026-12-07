@@ -1,0 +1,19 @@
+{
+  "readme_hash": "470481436e1b66bade514c6e92a46954c5f9e939",
+  "generated": "2026-12-07T05:17:47.987Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "A monorepo of official Cursor plugins for developer tools, productivity apps, and SaaS integrations. Each plugin lives in its own directory with a manifest file.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Developers who use Cursor and want ready-made plugins for GitHub, Google Workspace, Playwright, and other services.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "cursor",
+      "plugins",
+      "typescript",
+      "developer-tools",
+      "integrations"
+    ]
+  }
+}

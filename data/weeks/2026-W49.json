@@ -1,0 +1,485 @@
+{
+  "week": "2026-W49",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "generated": "2026-12-07T05:14:10.251Z",
+  "growth_source": "bootstrap",
+  "license": "Data is free to use. A link back to RepoWeekly is appreciated.",
+  "top": [
+    {
+      "rank": 1,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "muse",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "stars_total": 133179,
+      "stars_gained": 15240,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-07",
+        "open_issues": 11449,
+        "contributors": 965,
+        "good_first_issues": 5,
+        "age_days": 264
+      },
+      "summary": {
+        "what_it_is": "Orca is an open-source agent IDE that lets you run and orchestrate a fleet of AI bots using your own subscriptions like Claude Code or Codex. It works across desktop, mobile, and remote runtimes, allowing you to manage agents from Slack, terminal, or a chat UI, and review their output with diff annotations.",
+        "why_trending": "The project gained over 15,000 stars in a single week, indicating a surge in interest, though the README does not specify a particular release or event driving the spike.",
+        "who_its_for": "Developers who want to coordinate multiple AI coding agents across local and remote machines with mobile access.",
+        "beginner_friendly": true,
+        "difficulty": "medium",
+        "tags": [
+          "ai-agents",
+          "orchestration",
+          "mobile-app",
+          "terminal",
+          "remote-runtime"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "stars_total": 35989,
+      "stars_gained": 7983,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-07",
+        "open_issues": 12,
+        "contributors": 31,
+        "good_first_issues": 0,
+        "age_days": 215
+      },
+      "summary": {
+        "what_it_is": "A Claude Code skill bundle that adds 85 skills and 16 slash commands for bug hunting and red-team work, including 681 disclosed-report patterns across 24 vulnerability classes and enterprise attack matrices.",
+        "why_trending": "The project gained nearly 8,000 stars in one week, likely due to its comprehensive coverage of current CVE chains (2024–2026), support for multiple AI agent harnesses, and practical integration with bug-bounty platforms like HackerOne.",
+        "who_its_for": "Security researchers, bug-bounty hunters, and red-team operators who use Claude Code for authorized testing.",
+        "beginner_friendly": false,
+        "difficulty": "hard",
+        "tags": [
+          "ai-security",
+          "bug-bounty",
+          "claude-code",
+          "red-team",
+          "pentesting"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "avatar": "https://avatars.githubusercontent.com/u/45416?v=4",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "stars_total": 334037,
+      "stars_gained": 5642,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-11-28",
+        "open_issues": 390,
+        "contributors": 44,
+        "good_first_issues": 0,
+        "age_days": 423
+      },
+      "summary": {
+        "what_it_is": "Superpowers is a software development methodology for AI coding agents that provides composable skills to guide agents through a structured process: clarifying requirements, creating readable specs, planning with TDD and YAGNI principles, and executing via subagent-driven development.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers who use AI coding assistants and want a repeatable, skill-based workflow for their agents.",
+        "beginner_friendly": true,
+        "difficulty": "medium",
+        "tags": [
+          "ai",
+          "coding",
+          "skills",
+          "sdlc",
+          "subagent-driven-development"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "avatar": "https://avatars.githubusercontent.com/u/50469282?v=4",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "diagrams",
+        "drawio",
+        "mermaid",
+        "svg"
+      ],
+      "stars_total": 70371,
+      "stars_gained": 4658,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-06",
+        "open_issues": 47,
+        "contributors": 83,
+        "good_first_issues": 0,
+        "age_days": 234
+      },
+      "summary": {
+        "what_it_is": "An agent skill that generates editorial diagrams as self-contained HTML + SVG files. It supports 54 diagram types, matches your brand colors and fonts, and works with AI coding assistants like Claude Code, Cursor, GitHub Copilot, and Codex.",
+        "why_trending": "The project gained over 4,600 stars this week, likely driven by growing interest in AI agent tooling and the need for quick, brand-consistent diagram generation within AI-assisted workflows.",
+        "who_its_for": "Developers using AI coding assistants who need to create architecture, sequence, quadrant, and other diagrams without leaving their agent session.",
+        "beginner_friendly": false,
+        "difficulty": "easy",
+        "tags": [
+          "agent-skills",
+          "diagrams",
+          "svg",
+          "data-visualization",
+          "ai-agents"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "command-line",
+        "data-science",
+        "dsh",
+        "dsh-plugin",
+        "golang",
+        "instagram",
+        "llms",
+        "nlp",
+        "osint",
+        "polymarket",
+        "python3",
+        "reddit",
+        "terminal",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ],
+      "stars_total": 81553,
+      "stars_gained": 4233,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-06",
+        "open_issues": 54,
+        "contributors": 207,
+        "good_first_issues": 0,
+        "age_days": 317
+      },
+      "summary": {
+        "what_it_is": "An agentic social search engine that searches across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and 15+ other sources, then uses an AI agent to synthesize results scored by real human engagement (upvotes, likes, views, betting odds). It installs as a plugin/skill for AI coding assistants like Claude Code, Codex, Cursor, and others.",
+        "why_trending": "Featured as GitHub Trending #1 Repository of the Day, with badges highlighting its trending status and a large weekly star gain (4,233 stars this week).",
+        "who_its_for": "Developers, researchers, and professionals who need real-time social intelligence aggregated from multiple platforms.",
+        "beginner_friendly": false,
+        "difficulty": "easy",
+        "tags": [
+          "ai-agent",
+          "social-search",
+          "osint",
+          "cli",
+          "python"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video-clipping",
+        "video-editing-software",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
+      ],
+      "stars_total": 22762,
+      "stars_gained": 4162,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-07",
+        "open_issues": 49,
+        "contributors": 19,
+        "good_first_issues": 0,
+        "age_days": 516
+      },
+      "summary": {
+        "what_it_is": "AutoClip is a local-first desktop application that automatically turns long videos, podcasts, interviews, and live streams into short clips ready for TikTok, YouTube Shorts, Reels, and other platforms. It handles speaker tracking, caption generation, cover creation, and title writing entirely on your machine without subscriptions.",
+        "why_trending": "The project recently released v1.6 with major new features including an AI Style Cloner that extracts visual styles from reference clips, a 36-template studio with GSAP motion effects, and live stream replay support for Twitch and other platforms.",
+        "who_its_for": "Content creators, podcasters, and streamers who want to repurpose long-form video into short-form clips without paying for cloud services.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "ai-video-editor",
+          "desktop-app",
+          "local-first",
+          "video-clipping",
+          "content-repurposing"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "stars_total": 19568,
+      "stars_gained": 3232,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-07",
+        "open_issues": 233,
+        "contributors": 63,
+        "good_first_issues": 6,
+        "age_days": 734
+      },
+      "summary": {
+        "what_it_is": "OpenUI is a full-stack, framework-agnostic Generative UI framework centered on OpenUI Lang, a compact streaming-first language that lets models generate structured UI components progressively. It provides runtimes for React, Vue, Svelte, and Angular, along with built-in component libraries and chat interfaces.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers building AI-powered chat interfaces, copilots, or generative UI applications who want a streaming-first, component-driven approach.",
+        "beginner_friendly": true,
+        "difficulty": "medium",
+        "tags": [
+          "generative-ui",
+          "ai",
+          "llm",
+          "react",
+          "streaming"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars_total": 17015,
+      "stars_gained": 2853,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-05",
+        "open_issues": 23,
+        "contributors": 29,
+        "good_first_issues": 0,
+        "age_days": 324
+      },
+      "summary": {
+        "what_it_is": "A library of 16 Agent Skills for Google Stitch, packaged into three plugins (stitch-design, stitch-build, stitch-utilities) that work with coding agents like Cursor, Claude Code, Codex, and GitHub Copilot via the Stitch MCP server.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers using AI coding agents who want to integrate Google Stitch design and build capabilities into their workflow.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "agent-skills",
+          "google-stitch",
+          "mcp",
+          "coding-agents",
+          "typescript"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "avatar": "https://avatars.githubusercontent.com/u/29698109?v=4",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "topics": [
+        "cli",
+        "cplusplus",
+        "dsh-plugin",
+        "libdatachannel",
+        "mcp",
+        "remote-control",
+        "remote-desktop",
+        "rtc",
+        "rtp",
+        "slint",
+        "video-streaming",
+        "web-client",
+        "webrtc",
+        "xmake"
+      ],
+      "stars_total": 12136,
+      "stars_gained": 2822,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Other",
+        "last_push": "2026-12-07",
+        "open_issues": 253,
+        "contributors": 32,
+        "good_first_issues": 1,
+        "age_days": 1112
+      },
+      "summary": {
+        "what_it_is": "CrossDesk is a lightweight, cross-platform remote desktop application that lets you control Windows, macOS, and Linux computers from desktop, browser, mobile, or terminal clients. It supports direct LAN connections, a web client, and a multi-desktop view called DeskHub, and can be self-hosted.",
+        "why_trending": "The project shows Trendshift badges indicating high daily, weekly, and monthly ranking, and the README highlights recent features like a terminal CLI, MCP/Agent support, and a web client, which likely drive the recent star surge.",
+        "who_its_for": "Developers, system administrators, and teams who need a self-hosted, cross-platform remote desktop solution with web and terminal access.",
+        "beginner_friendly": true,
+        "difficulty": "medium",
+        "tags": [
+          "remote-desktop",
+          "webrtc",
+          "cross-platform",
+          "web-client",
+          "self-hosted"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "topics": [],
+      "stars_total": 22167,
+      "stars_gained": 1798,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": null,
+        "last_push": "2026-12-07",
+        "open_issues": 767,
+        "contributors": 39,
+        "good_first_issues": 0,
+        "age_days": 317
+      },
+      "summary": {
+        "what_it_is": "A monorepo of official Cursor plugins for developer tools, productivity apps, and SaaS integrations. Each plugin lives in its own directory with a manifest file.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers who use Cursor and want ready-made plugins for GitHub, Google Workspace, Playwright, and other services.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "cursor",
+          "plugins",
+          "typescript",
+          "developer-tools",
+          "integrations"
+        ]
+      }
+    }
+  ],
+  "gems": []
+}

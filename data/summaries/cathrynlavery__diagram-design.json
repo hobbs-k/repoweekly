@@ -1,0 +1,19 @@
+{
+  "readme_hash": "30cf56d7f1c312e1b2abf170328bd85200a2e4ec",
+  "generated": "2026-12-07T05:16:14.836Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "An agent skill that generates editorial diagrams as self-contained HTML + SVG files. It supports 54 diagram types, matches your brand colors and fonts, and works with AI coding assistants like Claude Code, Cursor, GitHub Copilot, and Codex.",
+    "why_trending": "The project gained over 4,600 stars this week, likely driven by growing interest in AI agent tooling and the need for quick, brand-consistent diagram generation within AI-assisted workflows.",
+    "who_its_for": "Developers using AI coding assistants who need to create architecture, sequence, quadrant, and other diagrams without leaving their agent session.",
+    "beginner_friendly": false,
+    "difficulty": "easy",
+    "tags": [
+      "agent-skills",
+      "diagrams",
+      "svg",
+      "data-visualization",
+      "ai-agents"
+    ]
+  }
+}

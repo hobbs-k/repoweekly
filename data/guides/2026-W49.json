@@ -1,0 +1,47 @@
+{
+  "week": "2026-W49",
+  "full_name": "stablyai/orca",
+  "generated": "2026-12-07T05:19:36.025Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "overview": "Orca is an open-source agent IDE that lets you run and orchestrate AI bots using your own subscriptions like Claude Code or Codex. It works across desktop, mobile, and remote runtimes, allowing you to manage agents from Slack, terminal, or a chat UI and review their output with diff annotations. A learner can study how to build a cross-platform TypeScript application that orchestrates multiple AI agents and integrates with external services.",
+  "how_to_start": [
+    "Visit https://orca.dev/download to download the pre-built desktop app for macOS, Windows, or Linux.",
+    "Read the documentation at https://orca.dev/docs to understand the architecture and features.",
+    "Join the Discord community at https://discord.gg/fzjDKHxv8Q for support and discussion.",
+    "The README does not include developer setup steps for building from source."
+  ],
+  "read_these": [
+    {
+      "what": "Orca Bots documentation (https://orca.dev/docs/bots)",
+      "why": "Explains how bots run on your own Claude Code or Codex and integrate with Slack, Linear, and GitHub."
+    },
+    {
+      "what": "Orchestration documentation (https://orca.dev/docs/cli/orchestration)",
+      "why": "Shows how a coordinator agent splits tasks and manages worker agents in parallel workspaces."
+    },
+    {
+      "what": "Ways to Run documentation (https://orca.dev/docs/ways-to-run)",
+      "why": "Covers remote servers, SSH hosts, and per-workspace cloud VMs for running agents anywhere."
+    },
+    {
+      "what": "Review AI Output documentation (https://orca.dev/docs/review/annotate-ai-diff)",
+      "why": "Describes the diff annotation system for reviewing and sending feedback to agents."
+    },
+    {
+      "what": "Mobile documentation (https://orca.dev/docs/mobile)",
+      "why": "Details the mobile companion app for notifications and chat when away from your desk."
+    }
+  ],
+  "first_contributions": [
+    "Improve documentation in the docs/readme folder for one of the 10 supported languages.",
+    "Add or improve tests for the orchestration or remote runtime features described in the docs.",
+    "Contribute to the mobile app (iOS/Android) listed in the README with its own release artifacts.",
+    "Pick up one of the 5 open good-first-issues to work on a beginner-friendly code change."
+  ],
+  "watch_out": [
+    "The project is 264 days old — relatively young for a complex cross-platform IDE.",
+    "965 contributors is a very high number for the project age, suggesting many drive-by contributions or a broad definition of contributor.",
+    "The README focuses on user-facing features and downloads, not developer onboarding or contribution guidelines.",
+    "No explicit CONTRIBUTING.md or development setup instructions are visible in the provided README."
+  ]
+}

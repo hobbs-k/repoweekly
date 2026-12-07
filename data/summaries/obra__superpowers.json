@@ -1,0 +1,19 @@
+{
+  "readme_hash": "28cc06947e5b52e794f85839b2e996277313918c",
+  "generated": "2026-12-07T05:15:56.481Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Superpowers is a software development methodology for AI coding agents that provides composable skills to guide agents through a structured process: clarifying requirements, creating readable specs, planning with TDD and YAGNI principles, and executing via subagent-driven development.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Developers who use AI coding assistants and want a repeatable, skill-based workflow for their agents.",
+    "beginner_friendly": true,
+    "difficulty": "medium",
+    "tags": [
+      "ai",
+      "coding",
+      "skills",
+      "sdlc",
+      "subagent-driven-development"
+    ]
+  }
+}

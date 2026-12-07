@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "repos": {
     "23080960124/ibm-spss-statistics": {
       "first_seen": "2026-11-23",
@@ -1331,7 +1331,7 @@
     },
     "p-e-w/heretic": {
       "first_seen": "2026-11-23",
-      "last_in_top200": "2026-11-23"
+      "last_in_top200": "2026-12-07"
     },
     "paipiange/nvzhuang": {
       "first_seen": "2026-11-23",
@@ -3187,7 +3187,7 @@
     },
     "stablyai/orca": {
       "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
+      "last_in_top200": "2026-12-07"
     },
     "stanfordnlp/dspy": {
       "first_seen": "2026-11-22",
@@ -10319,7 +10319,7 @@
     },
     "bitcoin/bitcoin": {
       "first_seen": "2026-11-10",
-      "last_in_top200": null
+      "last_in_top200": "2026-12-07"
     },
     "blader/humanizer": {
       "first_seen": "2026-11-10",
@@ -10471,7 +10471,7 @@
     },
     "cathrynlavery/diagram-design": {
       "first_seen": "2026-11-10",
-      "last_in_top200": "2026-11-23"
+      "last_in_top200": "2026-12-07"
     },
     "Cattmonkey/ChaosIntelligence": {
       "first_seen": "2026-11-10",
@@ -12003,7 +12003,7 @@
     },
     "mvanhorn/last30days-skill": {
       "first_seen": "2026-11-30",
-      "last_in_top200": "2026-11-30"
+      "last_in_top200": "2026-12-07"
     },
     "kajisho5/ffmpeg-skill": {
       "first_seen": "2026-11-30",
@@ -12011,7 +12011,7 @@
     },
     "google-labs-code/stitch-skills": {
       "first_seen": "2026-11-30",
-      "last_in_top200": "2026-11-30"
+      "last_in_top200": "2026-12-07"
     },
     "n8n-io/nod": {
       "first_seen": "2026-11-30",
@@ -12032,6 +12032,38 @@
     "pookjw/HermesEnabler": {
       "first_seen": "2026-11-30",
       "last_in_top200": "2026-11-30"
+    },
+    "elementalsouls/Claude-BugHunter": {
+      "first_seen": "2026-12-07",
+      "last_in_top200": "2026-12-07"
+    },
+    "obra/superpowers": {
+      "first_seen": "2026-12-07",
+      "last_in_top200": "2026-12-07"
+    },
+    "zhouxiaoka/autoclip": {
+      "first_seen": "2026-12-07",
+      "last_in_top200": "2026-12-07"
+    },
+    "thesysdev/openui": {
+      "first_seen": "2026-12-07",
+      "last_in_top200": "2026-12-07"
+    },
+    "kunkundi/crossdesk": {
+      "first_seen": "2026-12-07",
+      "last_in_top200": "2026-12-07"
+    },
+    "cursor/plugins": {
+      "first_seen": "2026-12-07",
+      "last_in_top200": "2026-12-07"
+    },
+    "anthropics/formal-math": {
+      "first_seen": "2026-12-07",
+      "last_in_top200": "2026-12-07"
+    },
+    "yc-software/qm": {
+      "first_seen": "2026-12-07",
+      "last_in_top200": "2026-12-07"
     }
   }
 }

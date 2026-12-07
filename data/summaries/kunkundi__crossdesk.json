@@ -1,0 +1,19 @@
+{
+  "readme_hash": "78367072f2ac4dc48d6e27ddaa419e539e8bdede",
+  "generated": "2026-12-07T05:17:32.468Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "CrossDesk is a lightweight, cross-platform remote desktop application that lets you control Windows, macOS, and Linux computers from desktop, browser, mobile, or terminal clients. It supports direct LAN connections, a web client, and a multi-desktop view called DeskHub, and can be self-hosted.",
+    "why_trending": "The project shows Trendshift badges indicating high daily, weekly, and monthly ranking, and the README highlights recent features like a terminal CLI, MCP/Agent support, and a web client, which likely drive the recent star surge.",
+    "who_its_for": "Developers, system administrators, and teams who need a self-hosted, cross-platform remote desktop solution with web and terminal access.",
+    "beginner_friendly": true,
+    "difficulty": "medium",
+    "tags": [
+      "remote-desktop",
+      "webrtc",
+      "cross-platform",
+      "web-client",
+      "self-hosted"
+    ]
+  }
+}

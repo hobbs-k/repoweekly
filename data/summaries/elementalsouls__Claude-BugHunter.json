@@ -1,0 +1,19 @@
+{
+  "readme_hash": "ddd9ad5a8a0dd46b9229fd83174c257ba1e13f54",
+  "generated": "2026-12-07T05:15:02.449Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "A Claude Code skill bundle that adds 85 skills and 16 slash commands for bug hunting and red-team work, including 681 disclosed-report patterns across 24 vulnerability classes and enterprise attack matrices.",
+    "why_trending": "The project gained nearly 8,000 stars in one week, likely due to its comprehensive coverage of current CVE chains (2024–2026), support for multiple AI agent harnesses, and practical integration with bug-bounty platforms like HackerOne.",
+    "who_its_for": "Security researchers, bug-bounty hunters, and red-team operators who use Claude Code for authorized testing.",
+    "beginner_friendly": false,
+    "difficulty": "hard",
+    "tags": [
+      "ai-security",
+      "bug-bounty",
+      "claude-code",
+      "red-team",
+      "pentesting"
+    ]
+  }
+}

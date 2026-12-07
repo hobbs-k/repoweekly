@@ -1,0 +1,82 @@
+{
+  "week": "2026-W49",
+  "source": "github.com/trending?since=weekly",
+  "fetched": "2026-12-07T05:13:56.561Z",
+  "repos": [
+    {
+      "full_name": "anthropics/formal-math",
+      "stars_this_week": 949,
+      "language": "Lean"
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars_this_week": 5939,
+      "language": null
+    },
+    {
+      "full_name": "p-e-w/heretic",
+      "stars_this_week": 2057,
+      "language": "Python"
+    },
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "stars_this_week": 4233,
+      "language": "Python"
+    },
+    {
+      "full_name": "zhouxiaoka/autoclip",
+      "stars_this_week": 4162,
+      "language": "Python"
+    },
+    {
+      "full_name": "stablyai/orca",
+      "stars_this_week": 15240,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "stars_this_week": 3232,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "stars_this_week": 7983,
+      "language": "Python"
+    },
+    {
+      "full_name": "kunkundi/crossdesk",
+      "stars_this_week": 2822,
+      "language": "C++"
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "stars_this_week": 4658,
+      "language": "HTML"
+    },
+    {
+      "full_name": "obra/superpowers",
+      "stars_this_week": 5642,
+      "language": "Shell"
+    },
+    {
+      "full_name": "yc-software/qm",
+      "stars_this_week": 405,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "cursor/plugins",
+      "stars_this_week": 1798,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "stars_this_week": 724,
+      "language": "C++"
+    },
+    {
+      "full_name": "google-labs-code/stitch-skills",
+      "stars_this_week": 2853,
+      "language": "TypeScript"
+    }
+  ]
+}
