@@ -1,0 +1,19 @@
+{
+  "readme_hash": "512644cc488f8e8acf839360f7de3e4c866138eb",
+  "generated": "2026-12-14T05:44:09.575Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "icm-architect is an agent skill that turns any process, idea, or problem into an ICM workspace — a folder structure that acts as agent architecture — or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format so it works with Codex, Gemini CLI, Claude Code, Cursor, GitHub Copilot, and other agents that read a SKILL.md file.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Developers and researchers building or using AI agents who want a vendor‑neutral, file‑based way to structure agent workspaces.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "agent-skills",
+      "icm",
+      "workspace-structure",
+      "ai-agents",
+      "folder-architecture"
+    ]
+  }
+}

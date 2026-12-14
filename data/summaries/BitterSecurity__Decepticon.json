@@ -1,0 +1,19 @@
+{
+  "readme_hash": "88562e1a154e10e9c5eca67f503415a1a88205e2",
+  "generated": "2026-12-14T05:44:55.285Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Decepticon is an autonomous red team agent that uses LLMs via LangGraph to plan and execute penetration testing tasks. It runs as a CLI backed by Docker Compose services (LiteLLM, PostgreSQL, Neo4j, etc.) and can drive tools like nmap, Ghidra, BloodHound, and Sliver C2.",
+    "why_trending": "The project recently released a previously paid self-hosted web workspace as a free Docker image, and AI-driven penetration testing is a hot topic.",
+    "who_its_for": "Red teamers, penetration testers, and security researchers who want an AI-assisted autonomous hacking agent.",
+    "beginner_friendly": false,
+    "difficulty": "hard",
+    "tags": [
+      "ai-penetration-testing",
+      "autonomous-agent",
+      "red-team",
+      "langgraph",
+      "cybersecurity"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "readme_hash": "0d50fe45c4ddcd43124bc8ff5cc26b99bd71f802",
+  "generated": "2026-12-14T05:44:29.496Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "LangBot is an open-source platform that lets you run AI agents in chat apps like Discord, Slack, Telegram, WeChat, and QQ. It connects to many AI models and provides a visual workflow editor to automate tasks, answer questions, and manage communities.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Community managers, developers, and teams who want to add AI assistants to their chat platforms.",
+    "beginner_friendly": true,
+    "difficulty": "easy",
+    "tags": [
+      "ai-agent",
+      "chatbot",
+      "multi-platform",
+      "workflow",
+      "self-hosted"
+    ]
+  }
+}

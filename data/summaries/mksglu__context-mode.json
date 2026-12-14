@@ -1,0 +1,19 @@
+{
+  "readme_hash": "f12fb566f24809b556ff5f6ff66249787dbb65a7",
+  "generated": "2026-12-14T05:45:03.304Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Context Mode is a free local plugin that runs tool output in a sandbox and stores it in a SQLite index on your machine, giving coding agents only the relevant parts so their context windows stay small. It works with 11 agents including Claude Code, Codex, and Gemini CLI.",
+    "why_trending": "The project reached the Hacker News front page and appeared on GitHub Trending multiple times, and it shows 39K stars with 1.1M npm downloads, indicating strong community adoption.",
+    "who_its_for": "Developers who use AI coding agents and want to reduce context usage while keeping data local.",
+    "beginner_friendly": false,
+    "difficulty": "easy",
+    "tags": [
+      "cli-plugin",
+      "context-management",
+      "sqlite",
+      "ai-agents",
+      "privacy"
+    ]
+  }
+}

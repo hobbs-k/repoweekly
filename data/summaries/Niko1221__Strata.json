@@ -1,0 +1,19 @@
+{
+  "readme_hash": "e4df3db1ace0f696b83675ea0773a8aab0ebeec7",
+  "generated": "2026-12-14T05:42:43.105Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Strata is a free, open-source desktop and terminal application that lets you run large AI models locally on Windows, Linux, or Mac. It supports Intel, AMD, Nvidia, and Apple hardware with one-click installers and provides optimized model packs for various memory sizes.",
+    "why_trending": "Recent release (v0.2.30) and growing interest in running large AI models locally on consumer hardware without cloud dependency.",
+    "who_its_for": "Anyone who wants to chat, code, or work with AI models privately on their own computer.",
+    "beginner_friendly": false,
+    "difficulty": "easy",
+    "tags": [
+      "local-ai",
+      "inference",
+      "desktop-app",
+      "cross-platform",
+      "llm"
+    ]
+  }
+}

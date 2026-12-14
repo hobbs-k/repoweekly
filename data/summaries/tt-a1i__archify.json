@@ -1,0 +1,19 @@
+{
+  "readme_hash": "2e8b42ae07b95756d7ef43ed44d7f4dbe82c86b0",
+  "generated": "2026-12-14T05:43:59.244Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Archify turns ideas, plans, or codebases into interactive diagrams and one-page answers. It works as an agent skill for AI coding tools like Claude Code, Codex, and Cursor to generate 10 diagram types, architecture diagnoses, story videos, and PR walkthroughs.",
+    "why_trending": "The project shows a stable version 3.3.5 release and reports 200K+ installs on skills.sh, indicating recent growth and adoption.",
+    "who_its_for": "Developers, students, and teams who want to visualize software architecture or explain ideas using AI-assisted diagrams.",
+    "beginner_friendly": true,
+    "difficulty": "easy",
+    "tags": [
+      "ai-agents",
+      "architecture-diagram",
+      "diagrams-as-code",
+      "mermaid",
+      "visualization"
+    ]
+  }
+}

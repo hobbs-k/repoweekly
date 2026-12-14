@@ -1,0 +1,47 @@
+{
+  "week": "2026-W50",
+  "full_name": "stablyai/orca",
+  "generated": "2026-12-14T05:46:24.248Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "overview": "Orca is an open-source agent IDE that lets you run multiple AI coding bots using your own subscriptions like Claude Code or Codex. It works across desktop, mobile, and remote machines, and can orchestrate multiple agents to work in parallel on tasks. Learners can study how to build a cross-platform TypeScript application that integrates with various AI providers and manages distributed agent workflows.",
+  "how_to_start": [
+    "Download Orca from https://orca.dev/download for your platform (macOS, Windows, or Linux)",
+    "Install the mobile companion app from iOS App Store or Google Play if you want mobile notifications",
+    "Configure your AI provider subscriptions (Claude Code, Codex, etc.) in the app settings",
+    "Read the documentation at https://orca.dev/docs to understand bots, orchestration, and remote runtime features"
+  ],
+  "read_these": [
+    {
+      "what": "Orca Bots documentation (https://orca.dev/docs/bots)",
+      "why": "Explains how to run bots in Slack, Linear, or GitHub using your own AI subscriptions"
+    },
+    {
+      "what": "Orchestration documentation (https://orca.dev/docs/cli/orchestration)",
+      "why": "Shows how a coordinator agent splits tasks and manages worker agents in parallel workspaces"
+    },
+    {
+      "what": "Ways to Run documentation (https://orca.dev/docs/ways-to-run)",
+      "why": "Covers running agents locally, on SSH hosts, or in per-workspace cloud VMs"
+    },
+    {
+      "what": "Mobile documentation (https://orca.dev/docs/mobile)",
+      "why": "Describes pairing the mobile app for notifications and remote agent interaction"
+    },
+    {
+      "what": "Review AI Output documentation (https://orca.dev/docs/review/annotate-ai-diff)",
+      "why": "Explains how to review diffs, leave line-level notes, and send feedback back to agents"
+    }
+  ],
+  "first_contributions": [
+    "Improve documentation for any of the six main features (Bots, Chat/Terminal, Orchestration, Remote, Mobile, Review)",
+    "Add or improve translations in the docs/readme folder for the nine supported languages",
+    "Create example bot configurations or workflows for common development tasks",
+    "Help triage and reproduce issues labeled as good-first-issue (5 currently open)"
+  ],
+  "watch_out": [
+    "Project is relatively young at 271 days old with rapidly evolving features",
+    "Large contributor count (1106) suggests many drive-by contributions; core maintainers may be fewer",
+    "MIT license is permissive but check for any CLA requirements before contributing",
+    "Mobile apps are at version 0.0.78 (Android) indicating early beta state"
+  ]
+}

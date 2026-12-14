@@ -1,0 +1,102 @@
+{
+  "week": "2026-W50",
+  "source": "github.com/trending?since=weekly",
+  "fetched": "2026-12-14T05:42:00.028Z",
+  "repos": [
+    {
+      "full_name": "magnitudedev/magnitude",
+      "stars_this_week": 8800,
+      "language": "Rust"
+    },
+    {
+      "full_name": "RinDig/icm-architect",
+      "stars_this_week": 5251,
+      "language": "Python"
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "stars_this_week": 4981,
+      "language": "Python"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "stars_this_week": 3596,
+      "language": "JavaScript"
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "stars_this_week": 3397,
+      "language": "C++"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "stars_this_week": 3924,
+      "language": "Python"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "stars_this_week": 4643,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "stars_this_week": 9653,
+      "language": "C++"
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "stars_this_week": 2340,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "stablyai/orca",
+      "stars_this_week": 19830,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "stars_this_week": 2385,
+      "language": "Python"
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "stars_this_week": 3362,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "stars_this_week": 1735,
+      "language": "TypeScript"
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "stars_this_week": 2418,
+      "language": "Python"
+    },
+    {
+      "full_name": "jackwener/OpenCLI",
+      "stars_this_week": 1483,
+      "language": "JavaScript"
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars_this_week": 4664,
+      "language": null
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "stars_this_week": 7709,
+      "language": "Python"
+    },
+    {
+      "full_name": "jundot/omlx",
+      "stars_this_week": 1041,
+      "language": "Python"
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "stars_this_week": 5253,
+      "language": "JavaScript"
+    }
+  ]
+}

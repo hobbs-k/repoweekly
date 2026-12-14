@@ -1,11 +1,11 @@
 {
-  "readme_hash": "62751be164e0c6e629adb0b2688457011262aee8",
-  "generated": "2026-12-07T05:16:50.245Z",
+  "readme_hash": "66b076e3f9765efaada3e734ba0a5028fdf37805",
+  "generated": "2026-12-14T05:44:41.963Z",
   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "summary": {
-    "what_it_is": "OpenUI is a full-stack, framework-agnostic Generative UI framework centered on OpenUI Lang, a compact streaming-first language that lets models generate structured UI components progressively. It provides runtimes for React, Vue, Svelte, and Angular, along with built-in component libraries and chat interfaces.",
-    "why_trending": "No clear reason in the project's own text.",
-    "who_its_for": "Developers building AI-powered chat interfaces, copilots, or generative UI applications who want a streaming-first, component-driven approach.",
+    "what_it_is": "OpenUI is a full-stack, framework-agnostic Generative UI framework centered on OpenUI Lang, a compact streaming-first language for model-generated UI. It lets developers define component libraries, generate prompts from them, and render structured UI progressively as tokens stream, with runtimes for React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose, and native chat platforms like Slack and Discord.",
+    "why_trending": "The README promotes a 'Burn The Chat' campaign and an OpenUI Buildathon event, which likely drives recent attention. Generative UI and agent frameworks are also a hot topic in AI development.",
+    "who_its_for": "Developers building AI-powered chat interfaces, copilots, or interactive product flows who want to stream structured UI from LLMs across multiple frontend frameworks and messaging platforms.",
     "beginner_friendly": true,
     "difficulty": "medium",
     "tags": [
@@ -13,7 +13,7 @@
       "ai",
       "llm",
       "react",
-      "streaming"
+      "typescript"
     ]
   }
 }

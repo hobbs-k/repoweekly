@@ -1,19 +1,19 @@
 {
-  "readme_hash": "cab2f96c1da7dc6adde3d99b28f1938281285c46",
-  "generated": "2026-12-07T05:14:49.392Z",
+  "readme_hash": "1301c94f30083772455d503918303809464d41a4",
+  "generated": "2026-12-14T05:42:26.078Z",
   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "summary": {
-    "what_it_is": "Orca is an open-source agent IDE that lets you run and orchestrate a fleet of AI bots using your own subscriptions like Claude Code or Codex. It works across desktop, mobile, and remote runtimes, allowing you to manage agents from Slack, terminal, or a chat UI, and review their output with diff annotations.",
-    "why_trending": "The project gained over 15,000 stars in a single week, indicating a surge in interest, though the README does not specify a particular release or event driving the spike.",
-    "who_its_for": "Developers who want to coordinate multiple AI coding agents across local and remote machines with mobile access.",
-    "beginner_friendly": true,
-    "difficulty": "medium",
+    "what_it_is": "Orca is an open-source agent IDE that lets you run a fleet of AI coding bots using your own subscriptions like Claude Code or Codex. It works on desktop, mobile, and remote machines, and can orchestrate multiple agents to work in parallel on tasks.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Developers who want to manage and orchestrate multiple AI coding agents across different environments.",
+    "beginner_friendly": false,
+    "difficulty": "hard",
     "tags": [
       "ai-agents",
+      "automation",
+      "agent-ide",
       "orchestration",
-      "mobile-app",
-      "terminal",
-      "remote-runtime"
+      "mobile-app"
     ]
   }
 }

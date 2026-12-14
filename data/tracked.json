@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "repos": {
     "23080960124/ibm-spss-statistics": {
       "first_seen": "2026-11-23",
@@ -1015,7 +1015,7 @@
     },
     "Niko1221/Strata": {
       "first_seen": "2026-11-23",
-      "last_in_top200": "2026-11-23"
+      "last_in_top200": "2026-12-14"
     },
     "nilbuild/developer-roadmap": {
       "first_seen": "2026-11-23",
@@ -3187,7 +3187,7 @@
     },
     "stablyai/orca": {
       "first_seen": "2026-11-22",
-      "last_in_top200": "2026-12-07"
+      "last_in_top200": "2026-12-14"
     },
     "stanfordnlp/dspy": {
       "first_seen": "2026-11-22",
@@ -3811,7 +3811,7 @@
     },
     "tt-a1i/archify": {
       "first_seen": "2026-11-21",
-      "last_in_top200": "2026-11-23"
+      "last_in_top200": "2026-12-14"
     },
     "ttom795/Skyrim_Android": {
       "first_seen": "2026-11-21",
@@ -3891,7 +3891,7 @@
     },
     "unslothai/unsloth": {
       "first_seen": "2026-11-21",
-      "last_in_top200": null
+      "last_in_top200": "2026-12-14"
     },
     "upstash/context7": {
       "first_seen": "2026-11-21",
@@ -12047,7 +12047,7 @@
     },
     "thesysdev/openui": {
       "first_seen": "2026-12-07",
-      "last_in_top200": "2026-12-07"
+      "last_in_top200": "2026-12-14"
     },
     "kunkundi/crossdesk": {
       "first_seen": "2026-12-07",
@@ -12064,6 +12064,58 @@
     "yc-software/qm": {
       "first_seen": "2026-12-07",
       "last_in_top200": "2026-12-07"
+    },
+    "magnitudedev/magnitude": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "hindsightai/hindsight": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "RinDig/icm-architect": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "langbot-app/LangBot": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "BitterSecurity/Decepticon": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "mksglu/context-mode": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "jesdga95/basalt": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "andrewyng/openworker": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "koala73/worldmonitor": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "Infisical/infisical": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "jackwener/OpenCLI": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
+    },
+    "jundot/omlx": {
+      "first_seen": "2026-12-14",
+      "last_in_top200": "2026-12-14"
     }
   }
 }

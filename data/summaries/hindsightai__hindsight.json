@@ -1,0 +1,19 @@
+{
+  "readme_hash": "658aba79b4d5494e74cc4b9c9392de34ca30ede2",
+  "generated": "2026-12-14T05:43:46.937Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Hindsight is an agent memory system that enables AI agents to learn and improve over time, not just recall conversation history. It achieves state-of-the-art performance on long-term memory benchmarks and works with 25+ LLM providers.",
+    "why_trending": "The project recently rebranded from Vectorize to Hindsight AI and published benchmark results showing state-of-the-art accuracy on the LongMemEval benchmark, independently verified by Virginia Tech and The Washington Post. It also appeared as a GitHub Trending Repository of the Day.",
+    "who_its_for": "Developers building AI agents who need persistent, learning memory for production applications.",
+    "beginner_friendly": false,
+    "difficulty": "medium",
+    "tags": [
+      "agent-memory",
+      "ai-agents",
+      "long-term-memory",
+      "docker",
+      "python"
+    ]
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "week": "2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "generated": "2026-12-14T05:42:12.692Z",
+  "growth_source": "bootstrap",
+  "license": "Data is free to use. A link back to RepoWeekly is appreciated.",
+  "top": [
+    {
+      "rank": 1,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "muse",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "stars_total": 133179,
+      "stars_gained": 19830,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-14",
+        "open_issues": 12761,
+        "contributors": 1106,
+        "good_first_issues": 5,
+        "age_days": 271
+      },
+      "summary": {
+        "what_it_is": "Orca is an open-source agent IDE that lets you run a fleet of AI coding bots using your own subscriptions like Claude Code or Codex. It works on desktop, mobile, and remote machines, and can orchestrate multiple agents to work in parallel on tasks.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers who want to manage and orchestrate multiple AI coding agents across different environments.",
+        "beginner_friendly": false,
+        "difficulty": "hard",
+        "tags": [
+          "ai-agents",
+          "automation",
+          "agent-ide",
+          "orchestration",
+          "mobile-app"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "topics": [],
+      "stars_total": 47060,
+      "stars_gained": 9653,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-12",
+        "open_issues": 2653,
+        "contributors": 475,
+        "good_first_issues": 0,
+        "age_days": 80
+      },
+      "summary": {
+        "what_it_is": "Strata is a free, open-source desktop and terminal application that lets you run large AI models locally on Windows, Linux, or Mac. It supports Intel, AMD, Nvidia, and Apple hardware with one-click installers and provides optimized model packs for various memory sizes.",
+        "why_trending": "Recent release (v0.2.30) and growing interest in running large AI models locally on consumer hardware without cloud dependency.",
+        "who_its_for": "Anyone who wants to chat, code, or work with AI models privately on their own computer.",
+        "beginner_friendly": false,
+        "difficulty": "easy",
+        "tags": [
+          "local-ai",
+          "inference",
+          "desktop-app",
+          "cross-platform",
+          "llm"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "topics": [],
+      "stars_total": 19155,
+      "stars_gained": 8800,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-14",
+        "open_issues": 105,
+        "contributors": 31,
+        "good_first_issues": 0,
+        "age_days": 184
+      },
+      "summary": {
+        "what_it_is": "Magnitude is an open-source inference engine that streams model parts across GPU, RAM, and SSD to run large language models on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or CPU-only systems.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers and users who want to run open models locally on their own hardware without cloud costs.",
+        "beginner_friendly": false,
+        "difficulty": "easy",
+        "tags": [
+          "inference-engine",
+          "local-llm",
+          "rust",
+          "cross-platform",
+          "hardware-acceleration"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "stars_total": 72692,
+      "stars_gained": 7709,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-13",
+        "open_issues": 242,
+        "contributors": 291,
+        "good_first_issues": 0,
+        "age_days": 409
+      },
+      "summary": {
+        "what_it_is": "Hindsight is an agent memory system that enables AI agents to learn and improve over time, not just recall conversation history. It achieves state-of-the-art performance on long-term memory benchmarks and works with 25+ LLM providers.",
+        "why_trending": "The project recently rebranded from Vectorize to Hindsight AI and published benchmark results showing state-of-the-art accuracy on the LongMemEval benchmark, independently verified by Virginia Tech and The Washington Post. It also appeared as a GitHub Trending Repository of the Day.",
+        "who_its_for": "Developers building AI agents who need persistent, learning memory for production applications.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "agent-memory",
+          "ai-agents",
+          "long-term-memory",
+          "docker",
+          "python"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "stars_total": 98821,
+      "stars_gained": 5253,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-14",
+        "open_issues": 382,
+        "contributors": 114,
+        "good_first_issues": 2,
+        "age_days": 242
+      },
+      "summary": {
+        "what_it_is": "Archify turns ideas, plans, or codebases into interactive diagrams and one-page answers. It works as an agent skill for AI coding tools like Claude Code, Codex, and Cursor to generate 10 diagram types, architecture diagnoses, story videos, and PR walkthroughs.",
+        "why_trending": "The project shows a stable version 3.3.5 release and reports 200K+ installs on skills.sh, indicating recent growth and adoption.",
+        "who_its_for": "Developers, students, and teams who want to visualize software architecture or explain ideas using AI-assisted diagrams.",
+        "beginner_friendly": true,
+        "difficulty": "easy",
+        "tags": [
+          "ai-agents",
+          "architecture-diagram",
+          "diagrams-as-code",
+          "mermaid",
+          "visualization"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "avatar": "https://avatars.githubusercontent.com/u/173111614?v=4",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "topics": [],
+      "stars_total": 12076,
+      "stars_gained": 5251,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-10-24",
+        "open_issues": 34,
+        "contributors": 1,
+        "good_first_issues": 0,
+        "age_days": 148
+      },
+      "summary": {
+        "what_it_is": "icm-architect is an agent skill that turns any process, idea, or problem into an ICM workspace — a folder structure that acts as agent architecture — or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format so it works with Codex, Gemini CLI, Claude Code, Cursor, GitHub Copilot, and other agents that read a SKILL.md file.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Developers and researchers building or using AI agents who want a vendor‑neutral, file‑based way to structure agent workspaces.",
+        "beginner_friendly": false,
+        "difficulty": "medium",
+        "tags": [
+          "agent-skills",
+          "icm",
+          "workspace-structure",
+          "ai-agents",
+          "folder-architecture"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "stars_total": 24530,
+      "stars_gained": 4981,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-14",
+        "open_issues": 84,
+        "contributors": 148,
+        "good_first_issues": 1,
+        "age_days": 1467
+      },
+      "summary": {
+        "what_it_is": "LangBot is an open-source platform that lets you run AI agents in chat apps like Discord, Slack, Telegram, WeChat, and QQ. It connects to many AI models and provides a visual workflow editor to automate tasks, answer questions, and manage communities.",
+        "why_trending": "No clear reason in the project's own text.",
+        "who_its_for": "Community managers, developers, and teams who want to add AI assistants to their chat platforms.",
+        "beginner_friendly": true,
+        "difficulty": "easy",
+        "tags": [
+          "ai-agent",
+          "chatbot",
+          "multi-platform",
+          "workflow",
+          "self-hosted"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "stars_total": 23465,
+      "stars_gained": 4643,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "MIT",
+        "last_push": "2026-12-13",
+        "open_issues": 257,
+        "contributors": 65,
+        "good_first_issues": 6,
+        "age_days": 741
+      },
+      "summary": {
+        "what_it_is": "OpenUI is a full-stack, framework-agnostic Generative UI framework centered on OpenUI Lang, a compact streaming-first language for model-generated UI. It lets developers define component libraries, generate prompts from them, and render structured UI progressively as tokens stream, with runtimes for React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose, and native chat platforms like Slack and Discord.",
+        "why_trending": "The README promotes a 'Burn The Chat' campaign and an OpenUI Buildathon event, which likely drives recent attention. Generative UI and agent frameworks are also a hot topic in AI development.",
+        "who_its_for": "Developers building AI-powered chat interfaces, copilots, or interactive product flows who want to stream structured UI from LLMs across multiple frontend frameworks and messaging platforms.",
+        "beginner_friendly": true,
+        "difficulty": "medium",
+        "tags": [
+          "generative-ui",
+          "ai",
+          "llm",
+          "react",
+          "typescript"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "stars_total": 12313,
+      "stars_gained": 3924,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-14",
+        "open_issues": 14,
+        "contributors": 26,
+        "good_first_issues": 0,
+        "age_days": 555
+      },
+      "summary": {
+        "what_it_is": "Decepticon is an autonomous red team agent that uses LLMs via LangGraph to plan and execute penetration testing tasks. It runs as a CLI backed by Docker Compose services (LiteLLM, PostgreSQL, Neo4j, etc.) and can drive tools like nmap, Ghidra, BloodHound, and Sliver C2.",
+        "why_trending": "The project recently released a previously paid self-hosted web workspace as a free Docker image, and AI-driven penetration testing is a hot topic.",
+        "who_its_for": "Red teamers, penetration testers, and security researchers who want an AI-assisted autonomous hacking agent.",
+        "beginner_friendly": false,
+        "difficulty": "hard",
+        "tags": [
+          "ai-penetration-testing",
+          "autonomous-agent",
+          "red-team",
+          "langgraph",
+          "cybersecurity"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "stars_total": 39406,
+      "stars_gained": 3596,
+      "daily_gains": [],
+      "spike": null,
+      "signals": {
+        "license": "Other",
+        "last_push": "2026-12-14",
+        "open_issues": 24,
+        "contributors": 109,
+        "good_first_issues": 0,
+        "age_days": 293
+      },
+      "summary": {
+        "what_it_is": "Context Mode is a free local plugin that runs tool output in a sandbox and stores it in a SQLite index on your machine, giving coding agents only the relevant parts so their context windows stay small. It works with 11 agents including Claude Code, Codex, and Gemini CLI.",
+        "why_trending": "The project reached the Hacker News front page and appeared on GitHub Trending multiple times, and it shows 39K stars with 1.1M npm downloads, indicating strong community adoption.",
+        "who_its_for": "Developers who use AI coding agents and want to reduce context usage while keeping data local.",
+        "beginner_friendly": false,
+        "difficulty": "easy",
+        "tags": [
+          "cli-plugin",
+          "context-management",
+          "sqlite",
+          "ai-agents",
+          "privacy"
+        ]
+      }
+    }
+  ],
+  "gems": []
+}

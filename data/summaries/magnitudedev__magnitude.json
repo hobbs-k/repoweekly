@@ -1,0 +1,19 @@
+{
+  "readme_hash": "d8f1464941fdeb15b927f2d075315f751634e32c",
+  "generated": "2026-12-14T05:43:34.117Z",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary": {
+    "what_it_is": "Magnitude is an open-source inference engine that streams model parts across GPU, RAM, and SSD to run large language models on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or CPU-only systems.",
+    "why_trending": "No clear reason in the project's own text.",
+    "who_its_for": "Developers and users who want to run open models locally on their own hardware without cloud costs.",
+    "beginner_friendly": false,
+    "difficulty": "easy",
+    "tags": [
+      "inference-engine",
+      "local-llm",
+      "rust",
+      "cross-platform",
+      "hardware-acceleration"
+    ]
+  }
+}
