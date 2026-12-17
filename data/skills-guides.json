@@ -5662,7 +5662,7 @@
   },
   "sybil-solutions/inference-optimisation-skill": {
     "v": 4,
-    "pushed_at": "2026-11-16T18:40:08Z",
+    "pushed_at": "2026-12-04T23:01:33Z",
     "sha": "fda968e7fc1996aa23c67139c755fe541c9d4be0",
     "compat": {
       "claude": {
@@ -6125,6 +6125,2591 @@
       "add": "/plugin marketplace add EL4CTEO/fast-anything",
       "install": [
         "/plugin install fast-anything@fast-anything"
+      ]
+    }
+  },
+  "Misakago/langcore-live2d-studio": {
+    "v": 4,
+    "pushed_at": "2026-12-15T15:01:01Z",
+    "sha": "eb433788158fd100ab014bb8f872af3085455424",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 6,
+      "scripts": [],
+      "script_count": 0
+    },
+    "repo": "langcore-live2d-studio",
+    "skill": "nb3-live2d-studio",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent claude-code --scope user --pin eb433788158fd100ab014bb8f872af3085455424"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Misakago/langcore-live2d-studio -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout eb433788158fd100ab014bb8f872af3085455424\nmkdir -p ~/.claude/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.claude/skills/nb3-live2d-studio"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent codex --scope user --pin eb433788158fd100ab014bb8f872af3085455424"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Misakago/langcore-live2d-studio -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout eb433788158fd100ab014bb8f872af3085455424\nmkdir -p ~/.agents/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.agents/skills/nb3-live2d-studio"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent cursor --scope user --pin eb433788158fd100ab014bb8f872af3085455424"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Misakago/langcore-live2d-studio -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout eb433788158fd100ab014bb8f872af3085455424\nmkdir -p ~/.cursor/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.cursor/skills/nb3-live2d-studio"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent github-copilot --scope user --pin eb433788158fd100ab014bb8f872af3085455424"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Misakago/langcore-live2d-studio -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout eb433788158fd100ab014bb8f872af3085455424\nmkdir -p ~/.copilot/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.copilot/skills/nb3-live2d-studio"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/Misakago/langcore-live2d-studio.git --scope user --path .agents/skills/nb3-live2d-studio"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent gemini-cli --scope user --pin eb433788158fd100ab014bb8f872af3085455424"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Misakago/langcore-live2d-studio -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout eb433788158fd100ab014bb8f872af3085455424\nmkdir -p ~/.gemini/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.gemini/skills/nb3-live2d-studio"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent opencode --scope user --pin eb433788158fd100ab014bb8f872af3085455424"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Misakago/langcore-live2d-studio -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout eb433788158fd100ab014bb8f872af3085455424\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.config/opencode/skills/nb3-live2d-studio"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Misakago/langcore-live2d-studio -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [],
+    "marketplace": null
+  },
+  "doorlessai/explainer-video": {
+    "v": 4,
+    "pushed_at": "2026-12-16T10:26:59Z",
+    "sha": "87e202fa6ffae90bac864def87792cfb425f0c62",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 7,
+      "scripts": [
+        "skills/explainer-video/scripts/quick-render.sh"
+      ],
+      "script_count": 1
+    },
+    "repo": "explainer-video",
+    "skill": "explainer-video",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install doorlessai/explainer-video explainer-video --agent claude-code --scope user --pin 87e202fa6ffae90bac864def87792cfb425f0c62"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add doorlessai/explainer-video -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/doorlessai/explainer-video.git skill-src\ngit -C skill-src checkout 87e202fa6ffae90bac864def87792cfb425f0c62\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/explainer-video ~/.claude/skills/explainer-video"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install doorlessai/explainer-video explainer-video --agent codex --scope user --pin 87e202fa6ffae90bac864def87792cfb425f0c62"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add doorlessai/explainer-video -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/doorlessai/explainer-video.git skill-src\ngit -C skill-src checkout 87e202fa6ffae90bac864def87792cfb425f0c62\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/explainer-video ~/.agents/skills/explainer-video"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install doorlessai/explainer-video explainer-video --agent cursor --scope user --pin 87e202fa6ffae90bac864def87792cfb425f0c62"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add doorlessai/explainer-video -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/doorlessai/explainer-video.git skill-src\ngit -C skill-src checkout 87e202fa6ffae90bac864def87792cfb425f0c62\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/explainer-video ~/.cursor/skills/explainer-video"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install doorlessai/explainer-video explainer-video --agent github-copilot --scope user --pin 87e202fa6ffae90bac864def87792cfb425f0c62"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add doorlessai/explainer-video -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/doorlessai/explainer-video.git skill-src\ngit -C skill-src checkout 87e202fa6ffae90bac864def87792cfb425f0c62\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/explainer-video ~/.copilot/skills/explainer-video"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/doorlessai/explainer-video.git --scope user --path skills/explainer-video"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install doorlessai/explainer-video explainer-video --agent gemini-cli --scope user --pin 87e202fa6ffae90bac864def87792cfb425f0c62"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add doorlessai/explainer-video -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/doorlessai/explainer-video.git skill-src\ngit -C skill-src checkout 87e202fa6ffae90bac864def87792cfb425f0c62\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/explainer-video ~/.gemini/skills/explainer-video"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install doorlessai/explainer-video explainer-video --agent opencode --scope user --pin 87e202fa6ffae90bac864def87792cfb425f0c62"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add doorlessai/explainer-video -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/doorlessai/explainer-video.git skill-src\ngit -C skill-src checkout 87e202fa6ffae90bac864def87792cfb425f0c62\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/explainer-video ~/.config/opencode/skills/explainer-video"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add doorlessai/explainer-video -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "1. Install via your coding agent",
+        "steps": [
+          {
+            "text": "Send this single prompt to your agent:",
+            "code": "Help me install https://github.com/doorlessai/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.",
+            "lang": "text"
+          },
+          {
+            "text": "Or install in one command via skills.sh:",
+            "code": "npx skills add doorlessai/explainer-video",
+            "lang": "bash"
+          }
+        ]
+      }
+    ],
+    "marketplace": {
+      "marketplace": "kaomei-explainer-video",
+      "plugins": [
+        "explainer-video"
+      ],
+      "add": "/plugin marketplace add doorlessai/explainer-video",
+      "install": [
+        "/plugin install explainer-video@kaomei-explainer-video"
+      ]
+    }
+  },
+  "erkamyaman/unslop-anything": {
+    "v": 4,
+    "pushed_at": "2026-12-16T20:50:05Z",
+    "sha": "645fc9898720588c8d4a0d2c4ef3035bbaea280a",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 23,
+      "scripts": [
+        "skills/unslop-anything/scripts/detect.js",
+        "skills/unslop-anything/scripts/dom-probe.js",
+        "skills/unslop-anything/scripts/hook.js",
+        "skills/unslop-anything/scripts/record.js"
+      ],
+      "script_count": 4
+    },
+    "repo": "unslop-anything",
+    "skill": "unslop-anything",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install erkamyaman/unslop-anything unslop-anything --agent claude-code --scope user --pin 645fc9898720588c8d4a0d2c4ef3035bbaea280a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add erkamyaman/unslop-anything -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/erkamyaman/unslop-anything.git skill-src\ngit -C skill-src checkout 645fc9898720588c8d4a0d2c4ef3035bbaea280a\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/unslop-anything ~/.claude/skills/unslop-anything"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install erkamyaman/unslop-anything unslop-anything --agent codex --scope user --pin 645fc9898720588c8d4a0d2c4ef3035bbaea280a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add erkamyaman/unslop-anything -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/erkamyaman/unslop-anything.git skill-src\ngit -C skill-src checkout 645fc9898720588c8d4a0d2c4ef3035bbaea280a\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/unslop-anything ~/.agents/skills/unslop-anything"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install erkamyaman/unslop-anything unslop-anything --agent cursor --scope user --pin 645fc9898720588c8d4a0d2c4ef3035bbaea280a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add erkamyaman/unslop-anything -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/erkamyaman/unslop-anything.git skill-src\ngit -C skill-src checkout 645fc9898720588c8d4a0d2c4ef3035bbaea280a\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/unslop-anything ~/.cursor/skills/unslop-anything"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install erkamyaman/unslop-anything unslop-anything --agent github-copilot --scope user --pin 645fc9898720588c8d4a0d2c4ef3035bbaea280a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add erkamyaman/unslop-anything -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/erkamyaman/unslop-anything.git skill-src\ngit -C skill-src checkout 645fc9898720588c8d4a0d2c4ef3035bbaea280a\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/unslop-anything ~/.copilot/skills/unslop-anything"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/erkamyaman/unslop-anything.git --scope user --path skills/unslop-anything"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install erkamyaman/unslop-anything unslop-anything --agent gemini-cli --scope user --pin 645fc9898720588c8d4a0d2c4ef3035bbaea280a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add erkamyaman/unslop-anything -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/erkamyaman/unslop-anything.git skill-src\ngit -C skill-src checkout 645fc9898720588c8d4a0d2c4ef3035bbaea280a\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/unslop-anything ~/.gemini/skills/unslop-anything"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install erkamyaman/unslop-anything unslop-anything --agent opencode --scope user --pin 645fc9898720588c8d4a0d2c4ef3035bbaea280a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add erkamyaman/unslop-anything -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/erkamyaman/unslop-anything.git skill-src\ngit -C skill-src checkout 645fc9898720588c8d4a0d2c4ef3035bbaea280a\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/unslop-anything ~/.config/opencode/skills/unslop-anything"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add erkamyaman/unslop-anything -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Install",
+        "steps": [
+          {
+            "text": "",
+            "code": "npx unslop-anything",
+            "lang": "bash"
+          }
+        ]
+      }
+    ],
+    "marketplace": {
+      "marketplace": "unslop-anything",
+      "plugins": [
+        "unslop-anything"
+      ],
+      "add": "/plugin marketplace add erkamyaman/unslop-anything",
+      "install": [
+        "/plugin install unslop-anything@unslop-anything"
+      ]
+    }
+  },
+  "PopostAI/popost": {
+    "v": 4,
+    "pushed_at": "2026-12-17T06:17:11Z",
+    "sha": "0095307ea7e003a7ca69860c47697f9fa7a79759",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 2501,
+      "scripts": [
+        "skills/popost/assets/canvas/assets/dist-DAI3U0Jz.js",
+        "skills/popost/assets/canvas/assets/es-3zEBH4X5.js",
+        "skills/popost/assets/canvas/assets/es-C_Ha8SM2.js",
+        "skills/popost/assets/canvas/assets/index-Dc4qgNYJ.js",
+        "skills/popost/assets/canvas/assets/jszip.min-BwYI3Gs3.js",
+        "skills/popost/assets/video/motion.js",
+        "skills/popost/assets/video/screen.js",
+        "skills/popost/assets/video/times.js"
+      ],
+      "script_count": 985
+    },
+    "repo": "popost",
+    "skill": "popost",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install PopostAI/popost popost --agent claude-code --scope user --pin 0095307ea7e003a7ca69860c47697f9fa7a79759"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add PopostAI/popost -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/PopostAI/popost.git skill-src\ngit -C skill-src checkout 0095307ea7e003a7ca69860c47697f9fa7a79759\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/popost ~/.claude/skills/popost"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install PopostAI/popost popost --agent codex --scope user --pin 0095307ea7e003a7ca69860c47697f9fa7a79759"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add PopostAI/popost -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/PopostAI/popost.git skill-src\ngit -C skill-src checkout 0095307ea7e003a7ca69860c47697f9fa7a79759\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/popost ~/.agents/skills/popost"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install PopostAI/popost popost --agent cursor --scope user --pin 0095307ea7e003a7ca69860c47697f9fa7a79759"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add PopostAI/popost -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/PopostAI/popost.git skill-src\ngit -C skill-src checkout 0095307ea7e003a7ca69860c47697f9fa7a79759\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/popost ~/.cursor/skills/popost"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install PopostAI/popost popost --agent github-copilot --scope user --pin 0095307ea7e003a7ca69860c47697f9fa7a79759"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add PopostAI/popost -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/PopostAI/popost.git skill-src\ngit -C skill-src checkout 0095307ea7e003a7ca69860c47697f9fa7a79759\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/popost ~/.copilot/skills/popost"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/PopostAI/popost.git --scope user --path skills/popost"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install PopostAI/popost popost --agent gemini-cli --scope user --pin 0095307ea7e003a7ca69860c47697f9fa7a79759"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add PopostAI/popost -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/PopostAI/popost.git skill-src\ngit -C skill-src checkout 0095307ea7e003a7ca69860c47697f9fa7a79759\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/popost ~/.gemini/skills/popost"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install PopostAI/popost popost --agent opencode --scope user --pin 0095307ea7e003a7ca69860c47697f9fa7a79759"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add PopostAI/popost -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/PopostAI/popost.git skill-src\ngit -C skill-src checkout 0095307ea7e003a7ca69860c47697f9fa7a79759\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/popost ~/.config/opencode/skills/popost"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add PopostAI/popost -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Install once. Start with a link next time.",
+        "steps": [
+          {
+            "text": "Send this instruction to Codex, Claude Code (CC), DSH, WorkBuddy, or another agent that supports Skills and command-line tools:",
+            "code": "npm install -g popost && popost install — help me install Popost and remake viral content.",
+            "lang": "text"
+          },
+          {
+            "text": "A standard npm install then keeps itself up to date in the background (new patch and minor releases, checked against the registry before they are installed; only Skill copies that already exist are refreshed; popost upda",
+            "code": "Reference video: POST_LINK\nUse Popost to remake this viral video, following its style, structure, and hook.\nMy content: YOUR_IDEA",
+            "lang": "text"
+          }
+        ]
+      }
+    ],
+    "marketplace": null
+  },
+  "danielwh2/sprite-stacking": {
+    "v": 4,
+    "pushed_at": "2026-12-11T22:18:44Z",
+    "sha": "4293acec55c96c79c74c641f3bde5e8e6d07bf4c",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 8,
+      "scripts": [
+        "skills/sprite-stacking/scripts/articulate.py",
+        "skills/sprite-stacking/scripts/runtime.js",
+        "skills/sprite-stacking/scripts/vfx.py",
+        "skills/sprite-stacking/scripts/views_to_slices.py"
+      ],
+      "script_count": 4
+    },
+    "repo": "sprite-stacking",
+    "skill": "sprite-stacking",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install danielwh2/sprite-stacking sprite-stacking --agent claude-code --scope user --pin 4293acec55c96c79c74c641f3bde5e8e6d07bf4c"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add danielwh2/sprite-stacking -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/danielwh2/sprite-stacking.git skill-src\ngit -C skill-src checkout 4293acec55c96c79c74c641f3bde5e8e6d07bf4c\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/sprite-stacking ~/.claude/skills/sprite-stacking"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install danielwh2/sprite-stacking sprite-stacking --agent codex --scope user --pin 4293acec55c96c79c74c641f3bde5e8e6d07bf4c"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add danielwh2/sprite-stacking -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/danielwh2/sprite-stacking.git skill-src\ngit -C skill-src checkout 4293acec55c96c79c74c641f3bde5e8e6d07bf4c\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/sprite-stacking ~/.agents/skills/sprite-stacking"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install danielwh2/sprite-stacking sprite-stacking --agent cursor --scope user --pin 4293acec55c96c79c74c641f3bde5e8e6d07bf4c"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add danielwh2/sprite-stacking -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/danielwh2/sprite-stacking.git skill-src\ngit -C skill-src checkout 4293acec55c96c79c74c641f3bde5e8e6d07bf4c\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/sprite-stacking ~/.cursor/skills/sprite-stacking"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install danielwh2/sprite-stacking sprite-stacking --agent github-copilot --scope user --pin 4293acec55c96c79c74c641f3bde5e8e6d07bf4c"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add danielwh2/sprite-stacking -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/danielwh2/sprite-stacking.git skill-src\ngit -C skill-src checkout 4293acec55c96c79c74c641f3bde5e8e6d07bf4c\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/sprite-stacking ~/.copilot/skills/sprite-stacking"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/danielwh2/sprite-stacking.git --scope user --path skills/sprite-stacking"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install danielwh2/sprite-stacking sprite-stacking --agent gemini-cli --scope user --pin 4293acec55c96c79c74c641f3bde5e8e6d07bf4c"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add danielwh2/sprite-stacking -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/danielwh2/sprite-stacking.git skill-src\ngit -C skill-src checkout 4293acec55c96c79c74c641f3bde5e8e6d07bf4c\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/sprite-stacking ~/.gemini/skills/sprite-stacking"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install danielwh2/sprite-stacking sprite-stacking --agent opencode --scope user --pin 4293acec55c96c79c74c641f3bde5e8e6d07bf4c"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add danielwh2/sprite-stacking -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/danielwh2/sprite-stacking.git skill-src\ngit -C skill-src checkout 4293acec55c96c79c74c641f3bde5e8e6d07bf4c\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/sprite-stacking ~/.config/opencode/skills/sprite-stacking"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add danielwh2/sprite-stacking -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Install",
+        "steps": [
+          {
+            "text": "",
+            "code": "npx skills add danielwh2/sprite-stacking",
+            "lang": "bash"
+          }
+        ]
+      }
+    ],
+    "marketplace": null
+  },
+  "voyager-so/vork": {
+    "v": 4,
+    "pushed_at": "2026-12-10T07:08:48Z",
+    "sha": "33c4a814aa160e8373196e2815b7c80f61808b83",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 6,
+      "scripts": [
+        "skills/vork/scripts/chunk-export.py"
+      ],
+      "script_count": 1
+    },
+    "repo": "vork",
+    "skill": "vork",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install voyager-so/vork vork --agent claude-code --scope user --pin 33c4a814aa160e8373196e2815b7c80f61808b83"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add voyager-so/vork -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/voyager-so/vork.git skill-src\ngit -C skill-src checkout 33c4a814aa160e8373196e2815b7c80f61808b83\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/vork ~/.claude/skills/vork"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install voyager-so/vork vork --agent codex --scope user --pin 33c4a814aa160e8373196e2815b7c80f61808b83"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add voyager-so/vork -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/voyager-so/vork.git skill-src\ngit -C skill-src checkout 33c4a814aa160e8373196e2815b7c80f61808b83\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/vork ~/.agents/skills/vork"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install voyager-so/vork vork --agent cursor --scope user --pin 33c4a814aa160e8373196e2815b7c80f61808b83"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add voyager-so/vork -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/voyager-so/vork.git skill-src\ngit -C skill-src checkout 33c4a814aa160e8373196e2815b7c80f61808b83\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/vork ~/.cursor/skills/vork"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install voyager-so/vork vork --agent github-copilot --scope user --pin 33c4a814aa160e8373196e2815b7c80f61808b83"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add voyager-so/vork -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/voyager-so/vork.git skill-src\ngit -C skill-src checkout 33c4a814aa160e8373196e2815b7c80f61808b83\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/vork ~/.copilot/skills/vork"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/voyager-so/vork.git --scope user --path skills/vork"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install voyager-so/vork vork --agent gemini-cli --scope user --pin 33c4a814aa160e8373196e2815b7c80f61808b83"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add voyager-so/vork -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/voyager-so/vork.git skill-src\ngit -C skill-src checkout 33c4a814aa160e8373196e2815b7c80f61808b83\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/vork ~/.gemini/skills/vork"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install voyager-so/vork vork --agent opencode --scope user --pin 33c4a814aa160e8373196e2815b7c80f61808b83"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add voyager-so/vork -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/voyager-so/vork.git skill-src\ngit -C skill-src checkout 33c4a814aa160e8373196e2815b7c80f61808b83\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/vork ~/.config/opencode/skills/vork"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add voyager-so/vork -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [],
+    "marketplace": {
+      "marketplace": "vork",
+      "plugins": [
+        "vork"
+      ],
+      "add": "/plugin marketplace add voyager-so/vork",
+      "install": [
+        "/plugin install vork@vork"
+      ]
+    }
+  },
+  "artemnovitckii/claude-animation-skills": {
+    "v": 4,
+    "pushed_at": "2026-12-14T01:59:55Z",
+    "sha": "e225238a715e5533c0c8f1579eb159a2b849760a",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 12,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 12,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 12,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 12,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 12,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "partial",
+        "checked": 12,
+        "fails": [
+          "anthropic: name \"anthropic\" may not contain \"anthropic\" or \"claude\""
+        ]
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 75,
+      "scripts": [
+        "skills/anthropic/build.py",
+        "skills/breakdown/build.py",
+        "skills/dan-koe/build.py",
+        "skills/graph/build.py",
+        "skills/kurzgesagt/build.py",
+        "skills/low-poly/build.py",
+        "skills/map-route/build.py",
+        "skills/minecraft/build.py"
+      ],
+      "script_count": 35
+    },
+    "repo": "claude-animation-skills",
+    "skill": "anthropic",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs anthropic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install artemnovitckii/claude-animation-skills anthropic --agent claude-code --scope user --pin e225238a715e5533c0c8f1579eb159a2b849760a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 16 skills. Use --skill <name> for one.",
+            "code": "npx skills add artemnovitckii/claude-animation-skills -a claude-code -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/artemnovitckii/claude-animation-skills.git skill-src\ngit -C skill-src checkout e225238a715e5533c0c8f1579eb159a2b849760a\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/anthropic ~/.claude/skills/anthropic"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs anthropic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install artemnovitckii/claude-animation-skills anthropic --agent codex --scope user --pin e225238a715e5533c0c8f1579eb159a2b849760a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 16 skills. Use --skill <name> for one.",
+            "code": "npx skills add artemnovitckii/claude-animation-skills -a codex -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/artemnovitckii/claude-animation-skills.git skill-src\ngit -C skill-src checkout e225238a715e5533c0c8f1579eb159a2b849760a\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/anthropic ~/.agents/skills/anthropic"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs anthropic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install artemnovitckii/claude-animation-skills anthropic --agent cursor --scope user --pin e225238a715e5533c0c8f1579eb159a2b849760a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 16 skills. Use --skill <name> for one.",
+            "code": "npx skills add artemnovitckii/claude-animation-skills -a cursor -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/artemnovitckii/claude-animation-skills.git skill-src\ngit -C skill-src checkout e225238a715e5533c0c8f1579eb159a2b849760a\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/anthropic ~/.cursor/skills/anthropic"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs anthropic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install artemnovitckii/claude-animation-skills anthropic --agent github-copilot --scope user --pin e225238a715e5533c0c8f1579eb159a2b849760a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 16 skills. Use --skill <name> for one.",
+            "code": "npx skills add artemnovitckii/claude-animation-skills -a github-copilot -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/artemnovitckii/claude-animation-skills.git skill-src\ngit -C skill-src checkout e225238a715e5533c0c8f1579eb159a2b849760a\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/anthropic ~/.copilot/skills/anthropic"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/artemnovitckii/claude-animation-skills.git --scope user --path skills/anthropic"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs anthropic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install artemnovitckii/claude-animation-skills anthropic --agent gemini-cli --scope user --pin e225238a715e5533c0c8f1579eb159a2b849760a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 16 skills. Use --skill <name> for one.",
+            "code": "npx skills add artemnovitckii/claude-animation-skills -a gemini-cli -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/artemnovitckii/claude-animation-skills.git skill-src\ngit -C skill-src checkout e225238a715e5533c0c8f1579eb159a2b849760a\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/anthropic ~/.gemini/skills/anthropic"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs anthropic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install artemnovitckii/claude-animation-skills anthropic --agent opencode --scope user --pin e225238a715e5533c0c8f1579eb159a2b849760a"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 16 skills. Use --skill <name> for one.",
+            "code": "npx skills add artemnovitckii/claude-animation-skills -a opencode -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/artemnovitckii/claude-animation-skills.git skill-src\ngit -C skill-src checkout e225238a715e5533c0c8f1579eb159a2b849760a\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/anthropic ~/.config/opencode/skills/anthropic"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 16 skills. Use --skill <name> for one.",
+            "code": "npx skills add artemnovitckii/claude-animation-skills -a windsurf -g --all"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Install",
+        "steps": [
+          {
+            "text": "You need macOS or Linux with ffmpeg, Node.js 18+ and Python 3.9+.",
+            "code": "brew install ffmpeg node        # if you don't have them\ngit clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills\ncd ~/claude-animation-skills && ./install.sh",
+            "lang": "bash"
+          }
+        ]
+      }
+    ],
+    "marketplace": {
+      "marketplace": "claude-animation-skills",
+      "plugins": [
+        "animation-skills"
+      ],
+      "add": "/plugin marketplace add artemnovitckii/claude-animation-skills",
+      "install": [
+        "/plugin install animation-skills@claude-animation-skills"
+      ]
+    }
+  },
+  "andrew-babo/muse4ai": {
+    "v": 4,
+    "pushed_at": "2026-12-17T07:26:26Z",
+    "sha": "b2584ee77992346321e3a591d68eda0887afa475",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 6,
+      "scripts": [],
+      "script_count": 0
+    },
+    "repo": "muse4ai",
+    "skill": "muse4ai",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install andrew-babo/muse4ai muse4ai --agent claude-code --scope user --pin b2584ee77992346321e3a591d68eda0887afa475"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add andrew-babo/muse4ai -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/andrew-babo/muse4ai.git skill-src\ngit -C skill-src checkout b2584ee77992346321e3a591d68eda0887afa475\nmkdir -p ~/.claude/skills\ncp -r skill-src/agent-kit/muse4ai ~/.claude/skills/muse4ai"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install andrew-babo/muse4ai muse4ai --agent codex --scope user --pin b2584ee77992346321e3a591d68eda0887afa475"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add andrew-babo/muse4ai -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/andrew-babo/muse4ai.git skill-src\ngit -C skill-src checkout b2584ee77992346321e3a591d68eda0887afa475\nmkdir -p ~/.agents/skills\ncp -r skill-src/agent-kit/muse4ai ~/.agents/skills/muse4ai"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install andrew-babo/muse4ai muse4ai --agent cursor --scope user --pin b2584ee77992346321e3a591d68eda0887afa475"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add andrew-babo/muse4ai -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/andrew-babo/muse4ai.git skill-src\ngit -C skill-src checkout b2584ee77992346321e3a591d68eda0887afa475\nmkdir -p ~/.cursor/skills\ncp -r skill-src/agent-kit/muse4ai ~/.cursor/skills/muse4ai"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install andrew-babo/muse4ai muse4ai --agent github-copilot --scope user --pin b2584ee77992346321e3a591d68eda0887afa475"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add andrew-babo/muse4ai -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/andrew-babo/muse4ai.git skill-src\ngit -C skill-src checkout b2584ee77992346321e3a591d68eda0887afa475\nmkdir -p ~/.copilot/skills\ncp -r skill-src/agent-kit/muse4ai ~/.copilot/skills/muse4ai"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/andrew-babo/muse4ai.git --scope user --path agent-kit/muse4ai"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install andrew-babo/muse4ai muse4ai --agent gemini-cli --scope user --pin b2584ee77992346321e3a591d68eda0887afa475"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add andrew-babo/muse4ai -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/andrew-babo/muse4ai.git skill-src\ngit -C skill-src checkout b2584ee77992346321e3a591d68eda0887afa475\nmkdir -p ~/.gemini/skills\ncp -r skill-src/agent-kit/muse4ai ~/.gemini/skills/muse4ai"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install andrew-babo/muse4ai muse4ai --agent opencode --scope user --pin b2584ee77992346321e3a591d68eda0887afa475"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add andrew-babo/muse4ai -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/andrew-babo/muse4ai.git skill-src\ngit -C skill-src checkout b2584ee77992346321e3a591d68eda0887afa475\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/agent-kit/muse4ai ~/.config/opencode/skills/muse4ai"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add andrew-babo/muse4ai -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Quick start",
+        "steps": [
+          {
+            "text": "1. Install. Windows 10 / 11: run the installer from the download page. Unsigned: More info → Run anyway (SHA-256 on download page). Linux x64, experimental: the .tar.gz on the same page — Install on Linux. 2. Add a Muse ",
+            "code": "{\n  \"mcpServers\": {\n    \"muse4ai\": {\n      \"url\": \"http://127.0.0.1:47821/mcp\"\n    }\n  }\n}",
+            "lang": "json"
+          },
+          {
+            "text": "5. Assign the first task.",
+            "code": "# from a terminal or a script\nmuse4ai login\nmuse4ai assign scriptwriter \"Write three opening lines for the launch video\" --request-id launch-01 --wait",
+            "lang": "bash"
+          },
+          {
+            "text": "",
+            "code": "# or in plain words, to an agent connected over MCP\nAsk @scriptwriter for three opening lines for the launch video, wait for the answer, then show it to me with the task code.",
+            "lang": "text"
+          }
+        ]
+      }
+    ],
+    "marketplace": null
+  },
+  "Aaryan1524/Visualize": {
+    "v": 4,
+    "pushed_at": "2026-12-17T05:15:46Z",
+    "sha": "b4811cfd3c1b7ebb3907979a22be6879c86052d2",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "no",
+        "checked": 1,
+        "fails": [
+          "Visualize: name \"visualize\" must match the folder \"Visualize\""
+        ]
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "no",
+        "checked": 1,
+        "fails": [
+          "Visualize: name \"visualize\" must match the folder \"Visualize\" for upload"
+        ]
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 579,
+      "scripts": [
+        "domains/index.mjs",
+        "domains/lru-trace/cases.mjs",
+        "domains/schwarzschild/cases.mjs",
+        "domains/turbofan-split/cases.mjs",
+        "examples/attention/model.test.ts",
+        "examples/attention/model.ts",
+        "examples/attention/scene.ts",
+        "examples/automatic-watch/build.mjs"
+      ],
+      "script_count": 332
+    },
+    "repo": "Visualize",
+    "skill": "Visualize",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent claude-code --scope user --pin b4811cfd3c1b7ebb3907979a22be6879c86052d2"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Aaryan1524/Visualize -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout b4811cfd3c1b7ebb3907979a22be6879c86052d2\nmkdir -p ~/.claude/skills\ncp -r skill-src ~/.claude/skills/Visualize && rm -rf ~/.claude/skills/Visualize/.git"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent codex --scope user --pin b4811cfd3c1b7ebb3907979a22be6879c86052d2"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Aaryan1524/Visualize -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout b4811cfd3c1b7ebb3907979a22be6879c86052d2\nmkdir -p ~/.agents/skills\ncp -r skill-src ~/.agents/skills/Visualize && rm -rf ~/.agents/skills/Visualize/.git"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent cursor --scope user --pin b4811cfd3c1b7ebb3907979a22be6879c86052d2"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Aaryan1524/Visualize -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout b4811cfd3c1b7ebb3907979a22be6879c86052d2\nmkdir -p ~/.cursor/skills\ncp -r skill-src ~/.cursor/skills/Visualize && rm -rf ~/.cursor/skills/Visualize/.git"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent github-copilot --scope user --pin b4811cfd3c1b7ebb3907979a22be6879c86052d2"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Aaryan1524/Visualize -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout b4811cfd3c1b7ebb3907979a22be6879c86052d2\nmkdir -p ~/.copilot/skills\ncp -r skill-src ~/.copilot/skills/Visualize && rm -rf ~/.copilot/skills/Visualize/.git"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/Aaryan1524/Visualize.git --scope user"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent gemini-cli --scope user --pin b4811cfd3c1b7ebb3907979a22be6879c86052d2"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Aaryan1524/Visualize -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout b4811cfd3c1b7ebb3907979a22be6879c86052d2\nmkdir -p ~/.gemini/skills\ncp -r skill-src ~/.gemini/skills/Visualize && rm -rf ~/.gemini/skills/Visualize/.git"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent opencode --scope user --pin b4811cfd3c1b7ebb3907979a22be6879c86052d2"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Aaryan1524/Visualize -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout b4811cfd3c1b7ebb3907979a22be6879c86052d2\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src ~/.config/opencode/skills/Visualize && rm -rf ~/.config/opencode/skills/Visualize/.git"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add Aaryan1524/Visualize -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Quick start",
+        "steps": [
+          {
+            "text": "Use Node.js 24+ and a compatible coding agent. For browser checks, install Chrome or Chromium. If you want to work on Visualize itself, see Contributing. 1. Run the command for your agent once.",
+            "code": "# Claude Code\ngit clone https://github.com/Aaryan1524/Visualize.git ~/.claude/skills/visualize && cd ~/.claude/skills/visualize && npm install\n\n# Codex\ngit clone https://github.com/Aaryan1524/Visualize.git ~/.agents/skills/visualize && cd ~/.agents/skills/visualize && npm install\n\n# Antigravity (CLI)\ngit clone https://github.com/Aaryan1524/Visualize.git ~/.gemini/config/skills/visualize && cd ~/.gemini/config/skills/visualize && npm install",
+            "lang": "sh"
+          },
+          {
+            "text": "2. Start a new session and ask for an explanation. Try “Show me how changing the bypass ratio affects a jet engine” or “Walk me through how an LRU cache decides what to evict.” An enabled agent can select the skill from ",
+            "code": "node examples/turbofan-studio/build.mjs --mode interactive --out dist/jet-demo.html\nnode examples/lru-studio/build.mjs --mode studio --out dist/cache-demo.html",
+            "lang": "sh"
+          }
+        ]
+      },
+      {
+        "heading": "Install",
+        "steps": [
+          {
+            "text": "Visualize follows the open Agent Skills standard — this repository is the skill folder. | Agent | Install command | Invoke with | |---|---|---| | Claude Code | git clone https://github.com/Aaryan1524/Visualize.git ~/.cla",
+            "code": "cd <your-visualize-folder> && npm install",
+            "lang": "sh"
+          }
+        ]
+      }
+    ],
+    "marketplace": null
+  },
+  "kubai087/kubai-icons": {
+    "v": 4,
+    "pushed_at": "2026-12-17T05:10:41Z",
+    "sha": "1ccdd2845695d75e02ce60547546aa07aff5f6f6",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 3,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 3,
+        "fails": []
+      },
+      "cursor": {
+        "status": "partial",
+        "checked": 3,
+        "fails": [
+          "duotone: name \"kubai-duotone\" must match the folder \"duotone\"",
+          "line: name \"kubai-line\" must match the folder \"line\""
+        ]
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 3,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 3,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "partial",
+        "checked": 3,
+        "fails": [
+          "duotone: name \"kubai-duotone\" must match the folder \"duotone\" for upload",
+          "line: name \"kubai-line\" must match the folder \"line\" for upload"
+        ]
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 3975,
+      "scripts": [
+        "badges/_disc.js",
+        "badges/_slash.js",
+        "badges/alert.js",
+        "badges/bolt.js",
+        "badges/check.js",
+        "badges/clock.js",
+        "badges/cog.js",
+        "badges/down.js"
+      ],
+      "script_count": 1303
+    },
+    "repo": "kubai-icons",
+    "skill": "kubai-icons",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent claude-code --scope user --pin 1ccdd2845695d75e02ce60547546aa07aff5f6f6"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 3 skills. Use --skill <name> for one.",
+            "code": "npx skills add kubai087/kubai-icons -a claude-code -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ccdd2845695d75e02ce60547546aa07aff5f6f6\nmkdir -p ~/.claude/skills\ncp -r skill-src ~/.claude/skills/kubai-icons && rm -rf ~/.claude/skills/kubai-icons/.git"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent codex --scope user --pin 1ccdd2845695d75e02ce60547546aa07aff5f6f6"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 3 skills. Use --skill <name> for one.",
+            "code": "npx skills add kubai087/kubai-icons -a codex -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ccdd2845695d75e02ce60547546aa07aff5f6f6\nmkdir -p ~/.agents/skills\ncp -r skill-src ~/.agents/skills/kubai-icons && rm -rf ~/.agents/skills/kubai-icons/.git"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent cursor --scope user --pin 1ccdd2845695d75e02ce60547546aa07aff5f6f6"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 3 skills. Use --skill <name> for one.",
+            "code": "npx skills add kubai087/kubai-icons -a cursor -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ccdd2845695d75e02ce60547546aa07aff5f6f6\nmkdir -p ~/.cursor/skills\ncp -r skill-src ~/.cursor/skills/kubai-icons && rm -rf ~/.cursor/skills/kubai-icons/.git"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent github-copilot --scope user --pin 1ccdd2845695d75e02ce60547546aa07aff5f6f6"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 3 skills. Use --skill <name> for one.",
+            "code": "npx skills add kubai087/kubai-icons -a github-copilot -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ccdd2845695d75e02ce60547546aa07aff5f6f6\nmkdir -p ~/.copilot/skills\ncp -r skill-src ~/.copilot/skills/kubai-icons && rm -rf ~/.copilot/skills/kubai-icons/.git"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/kubai087/kubai-icons.git --scope user"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent gemini-cli --scope user --pin 1ccdd2845695d75e02ce60547546aa07aff5f6f6"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 3 skills. Use --skill <name> for one.",
+            "code": "npx skills add kubai087/kubai-icons -a gemini-cli -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ccdd2845695d75e02ce60547546aa07aff5f6f6\nmkdir -p ~/.gemini/skills\ncp -r skill-src ~/.gemini/skills/kubai-icons && rm -rf ~/.gemini/skills/kubai-icons/.git"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent opencode --scope user --pin 1ccdd2845695d75e02ce60547546aa07aff5f6f6"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 3 skills. Use --skill <name> for one.",
+            "code": "npx skills add kubai087/kubai-icons -a opencode -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ccdd2845695d75e02ce60547546aa07aff5f6f6\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src ~/.config/opencode/skills/kubai-icons && rm -rf ~/.config/opencode/skills/kubai-icons/.git"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 3 skills. Use --skill <name> for one.",
+            "code": "npx skills add kubai087/kubai-icons -a windsurf -g --all"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Install the skill",
+        "steps": [
+          {
+            "text": "Copy this into your agent and send it:",
+            "code": "Install the Kubai Icons skill for me:\nclone https://github.com/kubai087/kubai-icons into your skills folder as kubai-icons\n(~/.claude/skills in Claude Code, ~/.agents/skills in Codex;\nif it's already there, pull the latest version instead),\nmake sure SKILL.md exists in that folder, and tell me when it's ready.",
+            "lang": "text"
+          },
+          {
+            "text": "Restart your agent, and the skill is ready. An agent without skill support can read SKILL.md from the cloned folder and follow it. > [!TIP] > The skill asks for careful geometry and several rounds of looking at its own s",
+            "code": "git clone https://github.com/kubai087/kubai-icons.git ~/.claude/skills/kubai-icons",
+            "lang": "bash"
+          },
+          {
+            "text": "Or download kubai-icons-v.zip from the skill release and unzip it there:",
+            "code": "unzip kubai-icons-v*.zip -d ~/.claude/skills/",
+            "lang": "bash"
+          }
+        ]
+      }
+    ],
+    "marketplace": null
+  },
+  "EricJujianZou/rederive": {
+    "v": 4,
+    "pushed_at": "2026-11-19T16:36:37Z",
+    "sha": "f8f4629de73a04ba23f40fe4659b629364fa47e9",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 3,
+      "scripts": [
+        "skills/rederive/scripts/history.sh",
+        "skills/rederive/scripts/structure.py"
+      ],
+      "script_count": 2
+    },
+    "repo": "rederive",
+    "skill": "rederive",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install EricJujianZou/rederive rederive --agent claude-code --scope user --pin f8f4629de73a04ba23f40fe4659b629364fa47e9"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add EricJujianZou/rederive -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/EricJujianZou/rederive.git skill-src\ngit -C skill-src checkout f8f4629de73a04ba23f40fe4659b629364fa47e9\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/rederive ~/.claude/skills/rederive"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install EricJujianZou/rederive rederive --agent codex --scope user --pin f8f4629de73a04ba23f40fe4659b629364fa47e9"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add EricJujianZou/rederive -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/EricJujianZou/rederive.git skill-src\ngit -C skill-src checkout f8f4629de73a04ba23f40fe4659b629364fa47e9\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/rederive ~/.agents/skills/rederive"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install EricJujianZou/rederive rederive --agent cursor --scope user --pin f8f4629de73a04ba23f40fe4659b629364fa47e9"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add EricJujianZou/rederive -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/EricJujianZou/rederive.git skill-src\ngit -C skill-src checkout f8f4629de73a04ba23f40fe4659b629364fa47e9\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/rederive ~/.cursor/skills/rederive"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install EricJujianZou/rederive rederive --agent github-copilot --scope user --pin f8f4629de73a04ba23f40fe4659b629364fa47e9"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add EricJujianZou/rederive -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/EricJujianZou/rederive.git skill-src\ngit -C skill-src checkout f8f4629de73a04ba23f40fe4659b629364fa47e9\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/rederive ~/.copilot/skills/rederive"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/EricJujianZou/rederive.git --scope user --path skills/rederive"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install EricJujianZou/rederive rederive --agent gemini-cli --scope user --pin f8f4629de73a04ba23f40fe4659b629364fa47e9"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add EricJujianZou/rederive -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/EricJujianZou/rederive.git skill-src\ngit -C skill-src checkout f8f4629de73a04ba23f40fe4659b629364fa47e9\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/rederive ~/.gemini/skills/rederive"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install EricJujianZou/rederive rederive --agent opencode --scope user --pin f8f4629de73a04ba23f40fe4659b629364fa47e9"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add EricJujianZou/rederive -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/EricJujianZou/rederive.git skill-src\ngit -C skill-src checkout f8f4629de73a04ba23f40fe4659b629364fa47e9\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/rederive ~/.config/opencode/skills/rederive"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add EricJujianZou/rederive -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Install",
+        "steps": [
+          {
+            "text": "",
+            "code": "npx skills add EricJujianZou/rederive",
+            "lang": ""
+          },
+          {
+            "text": "The same command installs it in Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, opencode, Windsurf, Amp, Goose and about 70 other agents. It puts the skill in every agent folder it finds in your project. Add -g t",
+            "code": "/plugin marketplace add EricJujianZou/rederive\n/plugin install rederive@rederive",
+            "lang": ""
+          },
+          {
+            "text": "By hand, clone the repo and copy skills/rederive into your agent's skills folder, such as ~/.claude/skills/ or ~/.agents/skills/:",
+            "code": "git clone https://github.com/EricJujianZou/rederive\ncp -r rederive/skills/rederive ~/.agents/skills/",
+            "lang": ""
+          }
+        ]
+      }
+    ],
+    "marketplace": {
+      "marketplace": "rederive",
+      "plugins": [
+        "rederive"
+      ],
+      "add": "/plugin marketplace add EricJujianZou/rederive",
+      "install": [
+        "/plugin install rederive@rederive"
       ]
     }
   }
